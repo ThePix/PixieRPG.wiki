@@ -8,7 +8,8 @@ The rules are somewhat inspired by DnD 4Ed, but slimmed down. You can find them 
 
 ## Character creation
 
-The exact rules are still to be decided, by a draft can be found here.
+The exact rules are still to be decided, but a draft can be found [here](Character-Creation).
 
 ## Game World
 
+Under development here.
