@@ -190,7 +190,7 @@ Reflex (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
 
 
-### Shadow-mage
+### Shadow-dancer
 Bonus to either sleight of hand OR deception
 
 - Hidden
@@ -232,9 +232,9 @@ Will (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 
 
 
-# Other packages
+# Magical Abilities
 
-### Shapeshifting
+### Shapeshifter
 - Cloak 1 (allows you to fashion the hide of an animal into a second skin over a week; when you put the skin on, you will take the form of that animal; must be a natural mammal, the size of a medium dog, up to the size of a horse; max stats dictated by wolf)
 - Your clothing transforms with you
 - Cloak 2 (allows you to fashion a second hide; can be any natural vertebrate of suitable size; max stats dictated by eagle)
@@ -244,12 +244,54 @@ Will (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 
 
 
-### Athlete
+### Living stone
 
+/Stone skin is a permanent condition that cannot be turned off./
+
+- Stone skin I (+2 armour, but -1 speed and reflex; skin looks pale and dry)
+- Unmoveable (as a std action, character plants his feet in the ground; cannot be moved until he next moves)
+- Grappling I (+1 to grappling rolls)
+- Shard burst (+2 attack vs reflex, 1d6 to all within 2 squares, once per encounter)
+- Bash I (+0 unarmed attack, doing 2d8 damage)
+- Stone skin II (+3 armour, but -1 speed and reflex; skin looks grey and unnatural)
+- Smash I (bashes the ground as a standard action, all with 1 square knocked prone)
+- Grappling II (+2 to grappling rolls)
+- Shard blast (blast 2, +4 attack vs reflex, once per encounter)
+- Bash II (+1 unarmed attack, doing 3d6 damage)
+- Stone skin III (+4 armour, but -1 speed and reflex; skin looks and feels like rock)
+- Smash II (bashes the ground as a standard action, all with 3 square knocked prone)
+- Grappling III (+3 to grappling rolls)
+- Shard storm (range 10 burst 1, +5 attack vs reflex, once per encounter)
+- Bash (+2 unarmed attack, doing 3d8 damage)
+- Grappling IV (+4 to grappling rolls)
+
+
+### Slimelord
+
+Stretchy (P) (character can extenbd arms and legs up to twice their length; useful for reaching high shelves, +3 to contortions and escapology)
+Resistant (P) (+5 bonus to stamina rolls against acid and poisons)
+Slime form (character becomes a  gelatinous mass like B.O.B. in 
+Acid spit
+
+
+### Bodyshock!
+
+Prehensile tongue (character's tongue grows to around 12" long, and can be used to hold and pick things up, about about the size of a can)
+Tentacle I (as a standard action, character can cause a tentacle to sprout from her belly; can be dismissed as a minor action)
+Tentacle II (character can cause tentacles to sprout from her sides; see Tentacle I for details; can attack separately)
+Spider legs (as a standard action, character can cause eight jointed legs to sprout from her sides, belly; can be dismissed as a minor action)
+, spiny body, snake hair, claws, camouflage, tail, gills, batwings, dragon breath
+
+
+# Other skillsets
+
+### Brawler
+- Unarmed combat
 - Athletics (+1 at level 1, + 2 at level 4, etc)
+
+### Acrobat
 - Acrobatics (+1 at level 2, + 2 at level 5, etc)
 - Movement (+1 at level 3, + 2 at level 9, etc)
-
 
 ### Meta-magic
 /This is only suitable for mages/
