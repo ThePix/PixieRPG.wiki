@@ -14,30 +14,33 @@ Base package for anyone not wanting to be a full mage.
 
 ### Warrior
 Bonus to hit (+1 at level 2, +2 at level 5, etc.) (does not stack!)
+
 Bonus hit points 1/lvl
 
 Specialise:
-Use a shield (+1 shield at level 1, +2 at level 4, +3 at level 7)
-Use 2H weapons (penalty is -4 at 0, -2 at 1, 0 at 5)
-Use two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19)
-Fight unarmed without penalty (penalty is -4 at 0, -2 at 1, 0 at 5)
-Use a polearm
+- Use a shield (+1 shield at level 1, +2 at level 4, +3 at level 7)
+- Use 2H weapons (penalty is -4 at 0, -2 at 1, 0 at 5)
+- Use two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19)
+- Fight unarmed without penalty (penalty is -4 at 0, -2 at 1, 0 at 5)
+- Use a polearm
+
 
 # Tank package
 
 This will work best in conjunction with the warrior package.
 
 ### Defender
-Mark
-Armour (+1 at level 1, +2 at level 4, +3 at level 7)
-Fortitude (+1 at level 2, +2 at level 5, +3 at level 8, etc)
-Bonus hit points 3/lvl
-Dazing blow
-Stunning blow
-Knockdown
-Draw in
-Push back
-Dance of blades
+
+- Mark
+- Armour (+1 at level 1, +2 at level 4, +3 at level 7)
+- Fortitude (+1 at level 2, +2 at level 5, +3 at level 8, etc)
+- Bonus hit points 3/lvl
+- Dazing blow (on successful attack, foe is dazed)
+- Stunning blow (on successful attack, foe is stunned)
+- Knockdown (on successful attack, foe is prone)
+- Draw in (on successful attack, you and foe move one square in your direction)
+- Push back (on successful attack, you and foe move one square in foe's direction)
+- Dance of blades (on successful attack, you and foe each move one square in any direction)
 
 # Striker packages
 
@@ -73,7 +76,8 @@ Fortitude (+1 at level 4, +2 at level 10, +3 at level 16, etc)
 # Mage packages
 
 ### Elementalist
-/The elementalist taps into the raw elements of fire, frost and storm. These are relatively powerful, but you need to attune first, and can only access spells from one element at a time. Could be suitable for a mage-fighter hybrid./
+_The elementalist taps into the raw elements of fire, frost and storm. These are relatively powerful, but you need to attune first, and can only access spells from one element at a time. Could be suitable for a mage-fighter hybrid._
+
 Bonus to Arcana
 
 - Attune (you become attuned to either fire, ice or storm, last about 15 minutes or until you attune again; allows you to cast either fire OR ice OR storm spells, on-going spells terminate when you re-cast Attune)
@@ -100,7 +104,7 @@ Bonus to Arcana
 
 
 
-/The shaman and druid could both be clerics; they are the only options that have any form of healing; they both allow the character to perform certain rituals/
+_The shaman and druid could both be clerics; they are the only options that have any form of healing; they both allow the character to perform certain rituals._
 
 ### Shaman (spirits)
 Bonus to history and religion
@@ -122,7 +126,7 @@ Bonus to history and religion
 - Curse
 - Cheat death (become a lich)
 
-Rituals
+#### Rituals
 Familiar joining (summon a natural beast, up to cat size, to be your familiar)
 Protection circle
 Create effigy (gives +2 bonus against that one target, can have only one effigy)
@@ -155,7 +159,7 @@ Bonus to nature, animal handling
 - Protection from elements
 
 
-Rituals
+#### Rituals
 - Borrowing (can enter the mind of a natural, non-hostile beast and control it)
 - Purification
 - Disease
@@ -166,8 +170,7 @@ Rituals
 
 
 ### Bodychanges
-Bonus to either acrobatics OR athletics?
-
+Bonus to either acrobatics
 Reflex (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
 - Jump
@@ -211,6 +214,7 @@ Bonus to either sleight of hand OR deception
 
 
 ### Mind-mage (single target only)
+
 +1 to diplomacy? skills at level 3, +2 at level 7
 
 Bonus to insight and either intimidation OR persuasion
@@ -235,6 +239,7 @@ Will (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 # Magical Abilities
 
 ### Shapeshifter
+
 - Cloak 1 (allows you to fashion the hide of an animal into a second skin over a week; when you put the skin on, you will take the form of that animal; must be a natural mammal, the size of a medium dog, up to the size of a horse; max stats dictated by wolf)
 - Your clothing transforms with you
 - Cloak 2 (allows you to fashion a second hide; can be any natural vertebrate of suitable size; max stats dictated by eagle)
@@ -246,7 +251,7 @@ Will (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 
 ### Living stone
 
-/Stone skin is a permanent condition that cannot be turned off./
+_Stone skin is a permanent condition that cannot be turned off._
 
 - Stone skin I (+2 armour, but -1 speed and reflex; skin looks pale and dry)
 - Unmoveable (as a std action, character plants his feet in the ground; cannot be moved until he next moves)
@@ -268,19 +273,20 @@ Will (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 
 ### Slimelord
 
-Stretchy (P) (character can extenbd arms and legs up to twice their length; useful for reaching high shelves, +3 to contortions and escapology)
-Resistant (P) (+5 bonus to stamina rolls against acid and poisons)
-Slime form (character becomes a  gelatinous mass like B.O.B. in 
-Acid spit
+- Stretchy (P) (character can extenbd arms and legs up to twice their length; useful for reaching high shelves, +3 to contortions and escapology)
+- Resistant (P) (+5 bonus to stamina rolls against acid and poisons)
+- Slime form (character becomes a  gelatinous mass like B.O.B. in 
+- Acid spit
+- Others?
 
 
 ### Bodyshock!
 
-Prehensile tongue (character's tongue grows to around 12" long, and can be used to hold and pick things up, about about the size of a can)
-Tentacle I (as a standard action, character can cause a tentacle to sprout from her belly; can be dismissed as a minor action)
-Tentacle II (character can cause tentacles to sprout from her sides; see Tentacle I for details; can attack separately)
-Spider legs (as a standard action, character can cause eight jointed legs to sprout from her sides, belly; can be dismissed as a minor action)
-, spiny body, snake hair, claws, camouflage, tail, gills, batwings, dragon breath
+- Prehensile tongue (character's tongue grows to around 12" long, and can be used to hold and pick things up, about about the size of a can)
+- Tentacle I (as a standard action, character can cause a tentacle to sprout from her belly; can be dismissed as a minor action)
+- Tentacle II (character can cause tentacles to sprout from her sides; see Tentacle I for details; can attack separately)
+- Spider legs (as a standard action, character can cause eight jointed legs to sprout from her sides, belly; can be dismissed as a minor action)
+- Also: spiny body, snake hair, claws, camouflage, tail, gills, batwings, dragon breath
 
 
 # Other skillsets
@@ -294,7 +300,7 @@ Spider legs (as a standard action, character can cause eight jointed legs to spr
 - Movement (+1 at level 3, + 2 at level 9, etc)
 
 ### Meta-magic
-/This is only suitable for mages/
+_This is only suitable for mages_
 
 Bonus casting (either extra PP or extra casting of once/encounter)
 
