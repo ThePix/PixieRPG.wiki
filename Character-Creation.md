@@ -2,7 +2,7 @@ I have taken the view that character creation should be simple. Players can buil
 
 # The Rules
 
-You start at level 3 to 5, as determined by the GM. You have two points per level. Each point buys a level in a profession-package, but you cannot go higher than you level. Each time you go up a level, you get two more points to spend. Some packages work well together. Some are useless without another package.
+You start at level 3 to 5, as determined by the GM. You have two points per level. Each point buys a level in a profession-package, but you cannot go higher than your current level. Each time you go up a level, you get two more points to spend. Some packages work well together. Some are useless without another package.
 
 You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Your skill is always equal to your level.
 
@@ -31,7 +31,13 @@ This will work best in conjunction with the warrior package.
 
 ### Defender
 
-- Mark
+_A character can only be subject to one mark at a time. A mark lasts until the marker marks another or the marked is marked by another or either party  is dead or unconscious. Marking a foe is a free action._
+
+- Mark I (marked foe is at -2 when an attack does not target you)
+- Mark II
+
+
+
 - Armour (+1 at level 1, +2 at level 4, +3 at level 7)
 - Fortitude (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 - Bonus hit points 3/lvl
@@ -273,9 +279,9 @@ _Stone skin is a permanent condition that cannot be turned off._
 
 ### Slimelord
 
-- Stretchy (P) (character can extenbd arms and legs up to twice their length; useful for reaching high shelves, +3 to contortions and escapology)
+- Stretchy (P) (character can extend arms and legs up to twice their length; useful for reaching high shelves, +3 to contortions and escapology)
 - Resistant (P) (+5 bonus to stamina rolls against acid and poisons)
-- Slime form (character becomes a  gelatinous mass like B.O.B. in 
+- Slime form (character becomes a  gelatinous mass like B.O.B. in MvA)
 - Acid spit
 - Others?
 
@@ -299,6 +305,19 @@ _Stone skin is a permanent condition that cannot be turned off._
 - Acrobatics (+1 at level 2, + 2 at level 5, etc)
 - Movement (+1 at level 3, + 2 at level 9, etc)
 
+### Observer
+- +1 to perception
+- Shadow vision (can see in poor light as though in good light)
+- +2 to perception (does not stack!)
+- Dark vision (can see in complete darkness)
+- +3 to perception (does not stack!)
+
+### Sneak
+- +1 to sneak
+- +1 to pick locks
+- +1 to disguise
+- etc.
+
 ### Meta-magic
 _This is only suitable for mages_
 
@@ -308,10 +327,13 @@ Bonus casting (either extra PP or extra casting of once/encounter)
 - Symbols (you spend five minutes creating a symbol on a solid surface, with a spell you know embedded in it; the spell can be triggered to go off at your word or when something touches or walks over the symbol; you can only have one symbol active at a time; a symbol fades after one hour)
 - Other (any spell you know with range "self" can be cast on a willing target within 1 square)
 - Discern magic (concentrating of an item or creature for 5 minutes, you get a good idea of the enchantments on it, including possibly traps)
+- Repeat I (any once per encounter spell can be cast twice per encounter)
 - Secret casting (you can cast spells without anyone knowing you are doing it)
 - Superior detect magic (as detect magic, but you get some idea of what each thing is; can detect invisible)
 - Multi (any spell you know with range "self" can be cast on any number of willing targets within 1 square)
+- Repeat II (any once per encounter spell can be cast three times per encounter)
 - Identify magic (as Identify magic, but you get an idea of who did the spell or enchanting if you know the author, or can recognise his work cf recognise a face or handwriting)
 - Runes (you spend some days imbuing an item with runes with a spell you know embedded in it)
+- Repeat III (any once per encounter spell can be cast five times per encounter)
 - Portals (you spend some days enchanting a pair of suitable structures as portals)
 
