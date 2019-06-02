@@ -1,5 +1,7 @@
 I have taken the view that character creation should be simple. Players can build the type of player they want, without having to worry about too much detail. The basic idea is players spend points to buy levels in career packages.
 
+_Note that this is still in the early stages, and what each package gives at each level is currently subject to change. For the most part abilities are in the right order, but I may add more, or blank levels (i.e., levels without any bonuses) to better balance them. Some abilities need more detailing. If you have any comments get in contact (eg, sign up to Github and create an issue)._ 
+
 # The Rules
 
 You start at level 3 to 5, as determined by the GM. You have two points per level. Each point buys a level in a profession-package, but you cannot go higher than your current level. Each time you go up a level, you get two more points to spend. Some packages work well together. Some are useless without another package.
@@ -9,6 +11,10 @@ _Note that abilities with the same name (other than the number) on the same list
 You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Your skill is always equal to your level.
 
 You can also spend 4 points on additional skills. This is a one-off; you do not get extra points when you go up a level.
+
+### Races
+
+If you want to play an exotic race, just put the name of the race on your character sheet. If you feel your character should have any special abilities due to that race, make sure you buy them.
 
 ### Skills
 
