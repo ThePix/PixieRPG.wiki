@@ -375,23 +375,36 @@ _This is only suitable for mages_
 
 # Key
 
-Each ability has a set of notes in square brackets indicating its nature.
+Each ability has a set of notes in square brackets indicating its nature. By default a spell or flourish (1) is instant, lasting only for the character's turn within a round; (2) can be cast once per round; and (3) can only be cast during a character's standard action.
 
 E - Expertise. Gives a permanent bonus to a skill or resistance.
+
 C - Change. A permanent change to the character.
+
 S - Spell. 
+
 F - Flourish. A special trick that the character can perform (if you consider it a non-magical spell, you will not be far wrong!).
+
 R - Ritual. A ritual is a spell that takes a significant time to complete (at least ten minutes and possibly days). Normal spell rules do not apply.
+
 A - Ability. Like a flourish, but takes a while to perform.
+
 X - Special rules apply.
-r - An on-going spell/flourish that will last one round, until the end of your next turn 
-o - An on-going spell/flourish that will last a number of rounds
-e - Spell/flourish can only be used once per encounter
-m - Spell/flourish can be performed as a minor action
-f - Spell/flourish can be performed as a free action
-p - Spell/flourish can be performed as an opportunity attack
+
+r - An on-going spell/flourish that will last one round, until the end of your next turn .
+
+o - An on-going spell/flourish that will last a number of rounds.
+
+e - Spell/flourish can only be used once per encounter.
+
+m - Spell/flourish can be performed as a minor action.
+
+f - Spell/flourish can be performed as a free action.
+
+p - Spell/flourish can be performed as an opportunity attack.
+
 l - An instant spell/flourish, but the effect is lasting, until cured (just as a weapon attack is instant, but the damage is still there until cured).
+
 x - Special rules apply.
 
 
-By default a spell or flourish (1) is instant, lasting only for the character's turn within a round; (2) can be cast once per round; and (3) can only be cast during a character's standard action.
