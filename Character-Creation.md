@@ -2,19 +2,42 @@ I have taken the view that character creation should be simple. Players can buil
 
 _Note that this is still in the early stages, and what each package gives at each level is currently subject to change. For the most part abilities are in the right order, but I may add more, or blank levels (i.e., levels without any bonuses) to better balance them. Some abilities need more detailing. If you have any comments get in contact (eg, sign up to Github and create an issue)._ 
 
-# The Rules
+# Character sheet
+
+Download the PDF from [here](https://github.com/ThePix/PixieRPG/blob/master/character_sheet.pdf).
+
+# Overview
 
 You start at level 3 to 5, as determined by the GM. You have two points per level. Each point buys a level in a profession-package, but you cannot go higher than your current level. Each time you go up a level, you get two more points to spend. Some packages work well together. Some are useless without another package.
 
+# Procedure
+
+Once you have printed out your character sheet, put in your character name.
+
+If you want to play an exotic race, just put the name of the race on your character sheet. If you feel your character should have any special abilities due to that race, make sure you buy them. If you want your character to have a certain profession put that in two. Both boxes are optional, and neither affect your rolls (just your role-playing).
+
+Put in your level, as decided by the GM; this will probably be between 3 and 5.
+
+You can spend 4 points on non-combat skills (this is a one-off; you do not get extra points when you go up a level). These will determine the "Init" value of each skill, and any skill you assign no points to will start at zero.
+
+You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Write this in under "Diplomacy". Your skill is always equal to your current level.
+
+You now need to select the profession packages you want. These should be listed in the top right, together with the level. You cannot have any at a higher level than your character is, and the total number of levels must not exceed twice your character's level.
+
+If your character is level four, you could split them 4/4 or 4/2/1/1 or even 1/1/1/1/1/1/1/1 (though I recommend getting the highest level in one package). You cannot have 5/3 or 3/3/3.
+
+Depending on your choices, you may have bonuses to your skills, record these in the "Abil" column, then determine the totals in the "Tot" boxes. Similarly, you may have bonuses to your resistances.
+
+You may also have weapon skills; write down the weapon, together with the skill total and the weapon damage. If you have no weapon skill, your character can still use a dagger with +0, doing d6 damage. If you have no unarmed skill, you can use half you highest melee skill (round down), damage d4.
+
+Finally, it is a good idea to list any ability that can be used in combat so you do not forget them.
+
 _Note that abilities with the same name (other than the number) on the same list REPLACE the lower versions; they do NOT stack with each other. A character cannot use Berserk I and Berserk II at the same time, when she gets Berserk II, Berserk I is lost forever. Skills from different lists do stack (unless noted otherwise)_
 
-You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Your skill is always equal to your level.
 
-You can also spend 4 points on additional (non-combat) skills. This is a one-off; you do not get extra points when you go up a level.
 
 ### Races
 
-If you want to play an exotic race, just put the name of the race on your character sheet. If you feel your character should have any special abilities due to that race, make sure you buy them.
 
 ### Skills
 
