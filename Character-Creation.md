@@ -361,7 +361,7 @@ _You could re-interpret this as fire-based or demonic or whatever, but the deter
 - +1 to disguise
 - etc.
 
-### Meta-magic
+### Meta-mage
 _This is only suitable for mages_
 
 - Detect magic [Fm] (you spend a standard or minor action to feel your surroundings, detecting any magic spells in effect, magical creatures or items, but not if invisible)
