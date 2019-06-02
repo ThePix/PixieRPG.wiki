@@ -47,3 +47,12 @@ Race course
 
 Great and minor houses. Is the system feudal?
  
+
+
+### The Pneumatic Network
+
+All the major cities have a pneumatic network. Messages are placed in purpose built capsules, and sent along pipes under the streets, propelled by vacuum or air pressure, to and from a node. Capsules are sorted at each node, and sent on the next leg of the journey. Centain nodes in each city also have magic portals open to other cities. A message might pass though half a dozen nodes in two or three cities before reaching its destination.
+
+Cities have numerous "pneumatic offices" where messages can be sent and received; large businesses and organisations have their own connections.
+
+It is rumoured that seers are employed at various points to intercept undesirable messages, and a secondary industry has appeared offering ways to encrypt messages, or to detect if it has been read.
