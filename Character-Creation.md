@@ -1,4 +1,4 @@
-I have taken the view that character creation should be simple. Players can build the type of player they want, without having to worry about too much detail. The basic idea is players spend points to buy levels in career packages.
+I have taken the view that character creation should be simple. Players can build the type of character they want, without having to worry about too much detail. The basic idea is players spend points to buy levels in career packages.
 
 _Note that this is still in the early stages, and what each package gives at each level is currently subject to change. For the most part abilities are in the right order, but I may add more, or blank levels (i.e., levels without any bonuses) to better balance them. Some abilities need more detailing. If you have any comments get in contact (eg, sign up to Github and create an issue)._ 
 
@@ -6,11 +6,11 @@ _Note that this is still in the early stages, and what each package gives at eac
 
 You start at level 3 to 5, as determined by the GM. You have two points per level. Each point buys a level in a profession-package, but you cannot go higher than your current level. Each time you go up a level, you get two more points to spend. Some packages work well together. Some are useless without another package.
 
-_Note that abilities with the same name (other than the number) on the same list REPLACE the lower versions; they do NOT stack with each other. A character cannot use Berserk I and Berserk II at the same time, when she gets Berserk II, Berserk I is lost forever._
+_Note that abilities with the same name (other than the number) on the same list REPLACE the lower versions; they do NOT stack with each other. A character cannot use Berserk I and Berserk II at the same time, when she gets Berserk II, Berserk I is lost forever. Skills from different lists do stack (unless noted otherwise)_
 
 You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Your skill is always equal to your level.
 
-You can also spend 4 points on additional skills. This is a one-off; you do not get extra points when you go up a level.
+You can also spend 4 points on additional (non-combat) skills. This is a one-off; you do not get extra points when you go up a level.
 
 ### Races
 
@@ -106,7 +106,7 @@ Bonus to survival and nature
 
 Bonus hit points 1/lvl
 
-Fortitude (+1 at level 4, +2 at level 10, +3 at level 16, etc)
+Stamina (+1 at level 4, +2 at level 10, +3 at level 16, etc)
 
 - Onslaught X: +5 to damage each successive round you hit a foe (not necessarily the same one), up to a max of +5X
 - Greater onslaught X: +5 to damage each successive round you attack a foe (not necessarily the same one, not necessarily successfully), up to a max of +5X
@@ -349,11 +349,19 @@ _You could re-interpret this as fire-based or demonic or whatever, but the deter
 - Movement (+1 at level 3, + 2 at level 9, etc)
 
 ### Observer
-- +1 to perception
-- Shadow vision (can see in poor light as though in good light)
-- +2 to perception (does not stack!)
-- Dark vision (can see in complete darkness)
-- +3 to perception (does not stack!)
+
+_Character must specialise in one sense: vision, sound or taste/smell. Can purchase the package multiple times for multiple senses._
+
+- Perception I (+1 to perception for vision, +2 for other senses)
+- Shadow vision (vision only; can see in poor light as though in good light)
+- Mimicry I (sound only; can perfectly mimic any normal voice)
+- Pheromones I (taste/smell only; can perfectly mimic any normal pheromones)
+- Perception II (+2 to perception for vision, +4 for other senses)
+- Dark sense (can see in complete darkness OR can navigate though the sense of smell or hearing)
+- Perception I (+3 to perception for vision, +6 for other senses)
+- Mimicry II (sound only; can perfectly mimic any sound in the normal range of hearing)
+- Pheromones II (taste/smell only; can perfectly mimic any subtle smell - nothing too strong!)
+- Perception I (+4 to perception for vision, +8 for other senses)
 
 ### Sneak
 - +1 to sneak
