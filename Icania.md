@@ -1,7 +1,7 @@
 _Note: This is just some random ideas, not all will be used._
 
 
-Upper Iconia is also know as the narrows. It is an awkward place to live, and not that popular at all nowadays, though most of the administrative buildings are here.
+Upper Icania is also know as the narrows. It is an awkward place to live, and not that popular at all nowadays, though most of the administrative buildings are here.
  
 Theatre names:
  
