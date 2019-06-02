@@ -4,9 +4,41 @@ I have taken the view that character creation should be simple. Players can buil
 
 You start at level 3 to 5, as determined by the GM. You have two points per level. Each point buys a level in a profession-package, but you cannot go higher than your current level. Each time you go up a level, you get two more points to spend. Some packages work well together. Some are useless without another package.
 
+_Note that abilities with the same name (other than the number) on the same list REPLACE the lower versions; they do NOT stack with each other. A character cannot use Berserk I and Berserk II at the same time, when she gets Berserk II, Berserk I is lost forever._
+
 You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Your skill is always equal to your level.
 
 You can also spend 4 points on additional skills. This is a one-off; you do not get extra points when you go up a level.
+
+### Skills
+
+- Stealth
+- Athletics (strength based)
+- Lifting
+- Acrobatics (dexterity)
+- Subtefuge (sleight of hand, disguise)
+- Animal handing (inc riding)
+- Survival
+- Perception
+- Insight
+
+- Arcana
+- History
+- Nature
+- Religion
+- Medicine
+
+- Bluff
+- Intimidation
+- Diplomacy
+
+### Resistances
+
+- Reflex (physical attacks, including elemental spells)
+- Stamina (poison, death)
+- Will (will contests, mind magic)
+
+
 
 # Fighter package
 
@@ -38,7 +70,7 @@ _A character can only be subject to one mark at a time. A mark lasts until the m
 
 
 
-- Armour (+1 at level 1, +2 at level 4, +3 at level 7)
+- Armour [] (+1 at level 1, +2 at level 4, +3 at level 7)
 - Fortitude (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 - Bonus hit points 3/lvl
 - Dazing blow (on successful attack, foe is dazed)
@@ -166,10 +198,10 @@ Bonus to nature, animal handling
 
 
 #### Rituals
-- Borrowing (can enter the mind of a natural, non-hostile beast and control it)
-- Purification
-- Disease
-- Fertility
+- Borrowing [R] (can enter the mind of a natural, non-hostile beast and control it)
+- Purification [R]
+- Disease [R]
+- Fertility [R]
 
 
 
@@ -179,9 +211,9 @@ Bonus to nature, animal handling
 Bonus to either acrobatics
 Reflex (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
-- Jump
-- Wallwalking
-- Haste
+- Jump [S]
+- Wallwalking [So]
+- Haste 
 - Healing
 - Retaliation (opportunity attack when foe makes an attack)
 - Dodge
@@ -202,42 +234,42 @@ Reflex (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 ### Shadow-dancer
 Bonus to either sleight of hand OR deception
 
-- Hidden
-- Pull (target feels drawn towards you. moves two squares)
+- Hidden [Sr]
+- Pull [S] (target feels drawn towards you. moves two squares)
 - Void 
-- Shadowbolt
-- Invisibility
-- Darkness
-- Weakness (target vulnerable to elemental attacks)
-- Sleep
-- Dark dreams
-- Shadow jaunt
-- Raise undead
-- Animate undead
-- Summon demon
-- Control demon
-- Curses
+- Shadowbolt [S]
+- Invisibility [Sr]
+- Darkness [Sr]
+- Weakness [Sr] (target vulnerable to elemental attacks)
+- Sleep [Sl]
+- Dark dreams [R]
+- Shadow jaunt [S]
+- Raise undead [R]
+- Animate undead [R]
+- Summon demon [R]
+- Control demon [Sr]
+- Curses [Sl]
 
 
 ### Mind-mage (single target only)
 
-+1 to diplomacy? skills at level 3, +2 at level 7
+Bonus to either intimidation OR bluff OR diplomacy
 
-Bonus to insight and either intimidation OR persuasion
+Will [E] (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 
-Will (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 
-- Study (+1 to attack OR +2 to spells on this list, +2 to impersonate)
-- Stagger (target forced back 1 square and falls to ground)
-- Control (force target to move up to two squares in your turn)
-- Mindblast
-- Mindmeld (two way communication, could be forced
-- Beast master (control a beast)
-- Delusion (target is convinced of one fact)
-- Mind protection (immune to mind magic)
-- Paralysis
-- Insanity (can choose to give a phobia, making target vulnerable to one element)
-- Beguile
+
+- Study [A] (+1 to attack OR +2 to spells on this list, +2 to impersonate)
+- Stagger [S] (target forced back 1 square and falls to ground)
+- Control [S] (force target to move up to two squares in your turn)
+- Mindblast [S]
+- Mindmeld [So] (two way communication, could be forced
+- Beast master [So] (control a beast)
+- Delusion [Sl] (target is convinced of one fact)
+- Mind protection [Sr] (immune to mind magic)
+- Paralysis [Sr]
+- Insanity [Sl] (can choose to give a phobia, making target vulnerable to one element)
+- Beguile [Sl]
 
 
 
@@ -246,12 +278,15 @@ Will (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 
 ### Shapeshifter
 
-- Cloak 1 (allows you to fashion the hide of an animal into a second skin over a week; when you put the skin on, you will take the form of that animal; must be a natural mammal, the size of a medium dog, up to the size of a horse; max stats dictated by wolf)
-- Your clothing transforms with you
-- Cloak 2 (allows you to fashion a second hide; can be any natural vertebrate of suitable size; max stats dictated by eagle)
-- Your clothing and anything you carry transforms with you
-- Cloak 3 (allows you to fashion a third hide; can be any natural vertebrate of any size)
-- No cloak (your cloak becomes a part of you, allowing you to transform at will)
+_A shapeshifter changes shape by putting on a magical cloak (but see _No cloak_). There is a special link between the cloak and the shift; no one else will be affected when wearing the cloak, and the shifter can only be connected to a limited number of cloaks (can unlink to a cloak at any time)._
+
+- Change I [A] (you don your second skin to transform into your beast form; or you take it off to become normal)
+- Cloak I [R] (allows you to fashion the hide of an animal into a second skin over a week; when you put the skin on, you will take the form of that animal; must be a natural mammal, the size of a medium dog, up to the size of a horse; max stats dictated by wolf)
+- Change II [A] (as Change I, but your clothing transforms with you)
+- Cloak II [R] (allows you to fashion a second hide; can be any natural vertebrate of suitable size; max stats dictated by eagle)
+- Change III [A] (as Change I, but your clothing and anything you are carrying transforms with you)
+- Cloak III [R] (allows you to fashion a third hide; can be any natural vertebrate of any size)
+- No cloak [R] (this ritual, which takes a week, causes your cloak to become a part of you)
 
 
 
@@ -259,39 +294,41 @@ Will (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 
 _Stone skin is a permanent condition that cannot be turned off._
 
-- Stone skin I (+2 armour, but -1 speed and reflex; skin looks pale and dry)
-- Unmoveable (as a std action, character plants his feet in the ground; cannot be moved until he next moves)
-- Grappling I (+1 to grappling rolls)
-- Shard burst (+2 attack vs reflex, 1d6 to all within 2 squares, once per encounter)
-- Bash I (+0 unarmed attack, doing 2d8 damage)
-- Stone skin II (+3 armour, but -1 speed and reflex; skin looks grey and unnatural)
-- Smash I (bashes the ground as a standard action, all with 1 square knocked prone)
-- Grappling II (+2 to grappling rolls)
-- Shard blast (blast 2, +4 attack vs reflex, once per encounter)
-- Bash II (+1 unarmed attack, doing 3d6 damage)
-- Stone skin III (+4 armour, but -1 speed and reflex; skin looks and feels like rock)
-- Smash II (bashes the ground as a standard action, all with 3 square knocked prone)
-- Grappling III (+3 to grappling rolls)
-- Shard storm (range 10 burst 1, +5 attack vs reflex, once per encounter)
-- Bash (+2 unarmed attack, doing 3d8 damage)
-- Grappling IV (+4 to grappling rolls)
+_You could re-interpret this as fire-based or demonic or whatever, but the deterioration to appearance must still apply._
+
+- Stone skin I [C] (+2 armour, but -1 speed and reflex; skin looks pale and dry)
+- Unmoveable [Ar] (as a std action, character plants his feet in the ground; cannot be moved until he next moves)
+- Grappling I [C] (+1 to grappling rolls)
+- Shard burst [A] (+2 attack vs reflex, 1d6 to all within 2 squares, once per encounter)
+- Bash I [A] (+0 unarmed attack, doing 2d8 damage)
+- Stone skin II [C] (+3 armour, but -1 speed and reflex; skin looks grey and unnatural)
+- Smash I [A] (bashes the ground as a standard action, all with 1 square knocked prone)
+- Grappling II [C] (+2 to grappling rolls)
+- Shard blast [A] (blast 2, +4 attack vs reflex, once per encounter)
+- Bash II [A] (+1 unarmed attack, doing 3d6 damage)
+- Stone skin III [C] (+4 armour, but -1 speed and reflex; skin looks and feels like rock)
+- Smash II [A] (bashes the ground as a standard action, all with 3 square knocked prone)
+- Grappling III [C] (+3 to grappling rolls)
+- Shard storm [A] (range 10 burst 1, +5 attack vs reflex, once per encounter)
+- Bash [A] (+2 unarmed attack, doing 3d8 damage)
+- Grappling IV [C] (+4 to grappling rolls)
 
 
 ### Slimelord
 
-- Stretchy (P) (character can extend arms and legs up to twice their length; useful for reaching high shelves, +3 to contortions and escapology)
-- Resistant (P) (+5 bonus to stamina rolls against acid and poisons)
-- Slime form (character becomes a  gelatinous mass like B.O.B. in MvA)
+- Stretchy [C] (character can extend arms and legs up to twice their length; useful for reaching high shelves, +3 to contortions and escapology)
+- Resistant [C] (+5 bonus to stamina rolls against acid and poisons)
+- Slime form [C] (character becomes a  gelatinous mass like B.O.B. in MvA)
 - Acid spit
 - Others?
 
 
 ### Bodyshock!
 
-- Prehensile tongue (character's tongue grows to around 12" long, and can be used to hold and pick things up, about about the size of a can)
-- Tentacle I (as a standard action, character can cause a tentacle to sprout from her belly; can be dismissed as a minor action)
-- Tentacle II (character can cause tentacles to sprout from her sides; see Tentacle I for details; can attack separately)
-- Spider legs (as a standard action, character can cause eight jointed legs to sprout from her sides, belly; can be dismissed as a minor action)
+- Prehensile tongue [C] (character's tongue grows to around 12" long, and can be used to hold and pick things up, about about the size of a can)
+- Tentacle I [Ao] (as a standard action, character can cause a tentacle to sprout from her belly; can be dismissed as a minor action)
+- Tentacle II [Ao] (character can cause tentacles to sprout from her sides; see Tentacle I for details; can attack separately)
+- Spider legs [Ao] (as a standard action, character can cause eight jointed legs to sprout from her sides, belly; can be dismissed as a minor action)
 - Also: spiny body, snake hair, claws, camouflage, tail, gills, batwings, dragon breath
 
 
@@ -321,19 +358,40 @@ _Stone skin is a permanent condition that cannot be turned off._
 ### Meta-magic
 _This is only suitable for mages_
 
-Bonus casting (either extra PP or extra casting of once/encounter)
+- Detect magic [Fm] (you spend a standard or minor action to feel your surroundings, detecting any magic spells in effect, magical creatures or items, but not if invisible)
+- Symbols [A] (you spend five minutes creating a symbol on a solid surface, with a spell you know embedded in it; the spell can be triggered to go off at your word or when something touches or walks over the symbol; you can only have one symbol active at a time; a symbol fades after one hour)
+- Other [X] (any spell you know with range "self" can be cast on a willing target within 1 square)
+- Discern magic I [A] (concentrating of an item or creature for 5 minutes, you get a good idea of the enchantments on it, including possibly traps)
+- Repeat I [X] (any once per encounter spell can be cast twice per encounter)
+- Secret casting [X] (you can cast spells without anyone knowing you are doing it)
+- Superior detect magic [Fm] (as detect magic, but you get some idea of what each thing is; can detect invisible)
+- Multi [X] (any spell you know with range "self" can be cast on any number of willing targets within 1 square)
+- Repeat II [X] (any once per encounter spell can be cast three times per encounter)
+- Discern magic II [A] (as Discern magic I, but you get an idea of who did the spell or enchanting if you know the author, or can recognise his work cf recognise a face or handwriting)
+- Runes [R] (you spend some days imbuing an item with runes with a spell you know embedded in it)
+- Repeat III [X] (any once per encounter spell can be cast five times per encounter)
+- Portals [R] (you spend some days enchanting a pair of suitable structures as portals)
 
-- Detect magic (you spend a standard or minor action to feel your surroundings, detecting any magic spells in effect, magical creatures or items, but not if invisible)
-- Symbols (you spend five minutes creating a symbol on a solid surface, with a spell you know embedded in it; the spell can be triggered to go off at your word or when something touches or walks over the symbol; you can only have one symbol active at a time; a symbol fades after one hour)
-- Other (any spell you know with range "self" can be cast on a willing target within 1 square)
-- Discern magic (concentrating of an item or creature for 5 minutes, you get a good idea of the enchantments on it, including possibly traps)
-- Repeat I (any once per encounter spell can be cast twice per encounter)
-- Secret casting (you can cast spells without anyone knowing you are doing it)
-- Superior detect magic (as detect magic, but you get some idea of what each thing is; can detect invisible)
-- Multi (any spell you know with range "self" can be cast on any number of willing targets within 1 square)
-- Repeat II (any once per encounter spell can be cast three times per encounter)
-- Identify magic (as Identify magic, but you get an idea of who did the spell or enchanting if you know the author, or can recognise his work cf recognise a face or handwriting)
-- Runes (you spend some days imbuing an item with runes with a spell you know embedded in it)
-- Repeat III (any once per encounter spell can be cast five times per encounter)
-- Portals (you spend some days enchanting a pair of suitable structures as portals)
 
+# Key
+
+Each ability has a set of notes in square brackets indicating its nature.
+
+E - Expertise. Gives a permanent bonus to a skill or resistance.
+C - Change. A permanent change to the character.
+S - Spell. 
+F - Flourish. A special trick that the character can perform (if you consider it a non-magical spell, you will not be far wrong!).
+R - Ritual. A ritual is a spell that takes a significant time to complete (at least ten minutes and possibly days). Normal spell rules do not apply.
+A - Ability. Like a flourish, but takes a while to perform.
+X - Special rules apply.
+r - An on-going spell/flourish that will last one round, until the end of your next turn 
+o - An on-going spell/flourish that will last a number of rounds
+e - Spell/flourish can only be used once per encounter
+m - Spell/flourish can be performed as a minor action
+f - Spell/flourish can be performed as a free action
+p - Spell/flourish can be performed as an opportunity attack
+l - An instant spell/flourish, but the effect is lasting, until cured (just as a weapon attack is instant, but the damage is still there until cured).
+x - Special rules apply.
+
+
+By default a spell or flourish (1) is instant, lasting only for the character's turn within a round; (2) can be cast once per round; and (3) can only be cast during a character's standard action.
