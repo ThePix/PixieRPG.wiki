@@ -358,7 +358,7 @@ _You could re-interpret this as fire-based or demonic or whatever, but the deter
 - Tentacle I [Ao] (as a standard action, character can cause a tentacle to sprout from her belly; can be dismissed as a minor action)
 - Tentacle II [Ao] (character can cause tentacles to sprout from her sides; see Tentacle I for details; can attack separately)
 - Spider legs [Ao] (as a standard action, character can cause eight jointed legs to sprout from her sides, belly; can be dismissed as a minor action)
-- Also: spiny body, snake hair, claws, camouflage, tail, gills, batwings, dragon breath
+- Also: spiny body, snake hair, claws, camouflage, tail, gills, batwings, dragon breath, poison
 
 
 # Other skillsets
