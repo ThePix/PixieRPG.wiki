@@ -392,6 +392,39 @@ _Character must specialise in one sense: vision, sound or taste/smell. Can purch
 - +1 to disguise
 - etc.
 
+
+### Social climber
+_If ranks are purchased as the character goes up a level, assume her family is on the ascent, and so her position is improving._
+
+- Wealthy I [C] (have own apartment in city)
+- Wealthy II [C] (have tiny villa in city, one staff, one +1 weapon or item (well made))
+- Noble I [C] (very minor noble)
+- Wealthy II [C] (have modest villa, three staff, two +1 weapon or item (well made))
+- Noble II [C] (minor noble)
+- Wealthy II [C] (have sizeable villa, five staff, two +1 weapon or item (magical))
+- Noble III [C] (major noble)
+- Wealthy II [C] (have lavish villa, eight staff, two +2 weapon or item (magical))
+- Noble IV [C] (royalty)
+- Wealthy II [C] (have lavish villa, twelve staff, and country estate, twenty staff, two +2 weapon or item (magical))
+
+
+### Leader
+_Note that you are not a ally of yourself; none of these have any effect on yourself_
+
+Bonuses to persuade and diplomacy
+
+- Inspire I [Am] (one ally within 5 squares get a +2 bonus to all rolls until your next round; ally must be capable to hearing and understanding you; this can be done as a minor action)
+- Signal [Af] (can communicate a simple, pre-arranged message - such as "attack now" - to any allies within sight, range unlimited, without foes noticing; this can be done as a free action)
+- Goad [Am] (causes a foe to attack, subject to Will save)
+- Inspire II [Am] (as Inspire I, but applies to up to two allies)
+- Coordinate I [Ae] (one ally within 5 squares can move up to two squares under your direction - i.e., both you and the ally must agree to the destination; useable once per encounter)
+- Lead by example [Af] (+4 to any skill check for your allies who have seen you accomplish a physical task this round until your next round; free action)
+- Inspire III [Am] (as Inspire I, but applies to up to three allies)
+- Incite [Am] (any neutral character within 10 squares will join your side; character must be capable to hearing and understanding you; powerful characters get a save against Will; this can be done as a minor action; affected characters may or may not choose to continue after one turn)
+- Coordinate II [Ae] (as Coordinate I, but applies to up to two allies)
+- Galvinise [Am] (one ally within 5 squares get a +2 bonus to all rolls until your next round, and on their turn gets a second standard action; ally must be capable to hearing and understanding you; this can be done as a minor action)
+
+
 ### Meta-mage
 _This is only suitable for mages_
 
