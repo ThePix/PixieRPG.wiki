@@ -74,16 +74,17 @@ _Note that abilities with the same name (other than the number) on the same list
 Base package for anyone not wanting to be a full mage.
 
 ### Warrior
-Bonus to hit (+1 at level 2, +2 at level 5, etc.) (does not stack!)
+_You must select a weapon specialisation from the five below. Bonuses from this package apply only to weapons of that type._
 
-Bonus hit points 1/lvl
+Bonus to hit (+1/lvl)
+Bonus hit points (+1/lvl)
 
 Specialise:
-- Use a shield (+1 shield at level 1, +2 at level 4, +3 at level 7)
-- Use 2H weapons (penalty is -4 at 0, -2 at 1, 0 at 5)
-- Use two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19)
-- Fight unarmed without penalty (penalty is -4 at 0, -2 at 1, 0 at 5)
-- Use a polearm
+- Sword and shield (+1 shield at level 1, +2 at level 4, +3 at level 7)
+- 2H weapon (penalty is -4 at 0, -2 at 1, 0 at 5)
+- Two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19)
+- Unarmed (penalty is -4 at 0, -2 at 1, 0 at 5)
+- Polearm
 
 
 # Tank package
@@ -118,6 +119,7 @@ You cannot do onslaught at the same time as berserk; you must choose if doing on
 Bonus to subterfuge
 
 Reflex (+1 at level 4, +2 at level 10, +3 at level 16, etc)
+Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
 Bonus hit points 1/lvl
 
@@ -130,6 +132,7 @@ Bonus to survival and nature
 Bonus hit points 1/lvl
 
 Stamina (+1 at level 4, +2 at level 10, +3 at level 16, etc)
+Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
 - Onslaught X: +5 to damage each successive round you hit a foe (not necessarily the same one), up to a max of +5X
 - Greater onslaught X: +5 to damage each successive round you attack a foe (not necessarily the same one, not necessarily successfully), up to a max of +5X
@@ -146,6 +149,7 @@ Stamina (+1 at level 4, +2 at level 10, +3 at level 16, etc)
 _The elementalist taps into the raw elements of fire, frost and storm. These are relatively powerful, but you need to attune first, and can only access spells from one element at a time. Could be suitable for a mage-fighter hybrid._
 
 Bonus to Arcana
+Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
 - Attune (you become attuned to either fire, ice or storm, last about 15 minutes or until you attune again; allows you to cast either fire OR ice OR storm spells, on-going spells terminate when you re-cast Attune)
 - Light
@@ -239,6 +243,7 @@ Bonus to nature, animal handling
 ### Bodychanges
 Bonus to either acrobatics
 Reflex (+1 at level 1, +2 at level 7, +3 at level 13, etc)
+Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
 - Jump [S]
 - Wallwalking [So]
@@ -306,6 +311,7 @@ Will [E] (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 # Magical Abilities
 
 ### Shapeshifter
+Initiative (+3 at level 1, +4 at level 7, +5 at level 13, etc) (only applies when in animal form)
 
 _A shapeshifter changes shape by putting on a magical cloak (but see _No cloak_). There is a special link between the cloak and the shift; no one else will be affected when wearing the cloak, and the shifter can only be connected to a limited number of cloaks (can unlink to a cloak at any time)._
 
@@ -368,6 +374,7 @@ _You could re-interpret this as fire-based or demonic or whatever, but the deter
 - Athletics (+1 at level 1, + 2 at level 4, etc)
 
 ### Acrobat
+- Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 - Acrobatics (+1 at level 2, + 2 at level 5, etc)
 - Movement (+1 at level 3, + 2 at level 9, etc)
 
