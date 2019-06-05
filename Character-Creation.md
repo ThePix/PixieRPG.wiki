@@ -30,6 +30,10 @@ Depending on your choices, you may have bonuses to your skills, record these in 
 
 You may also have weapon skills; write down the weapon, together with the skill total and the weapon damage. If you have no weapon skill, your character can still use a dagger with +0, doing d6 damage. If you have no unarmed skill, you can use half you highest melee skill (round down), damage d4.
 
+Your initiative is zero, plus any modifiers from profession-packages.
+
+Your movement is 5, plus any modifiers from profession-packages.
+
 Finally, it is a good idea to list any ability that can be used in combat so you do not forget them.
 
 _Note that abilities with the same name (other than the number) on the same list REPLACE the lower versions; they do NOT stack with each other. A character cannot use Berserk I and Berserk II at the same time, when she gets Berserk II, Berserk I is lost forever. Skills from different lists do stack (unless noted otherwise)_
@@ -77,10 +81,9 @@ Bonus hit points (+1/lvl)
 
 Specialise:
 - Sword and shield (+1 shield at level 1, +2 at level 4, +3 at level 7)
-- 2H weapon (penalty is -4 at 0, -2 at 1, 0 at 5)
+- 2H weapon/Polearm/Whip/Bow (penalty is -4 at 0, reducing by 1 each level,down to 0)
 - Two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19)
-- Unarmed (penalty is -4 at 0, -2 at 1, 0 at 5)
-- Polearm
+- Unarmed (2d4 at 2, 3d4 at 4, 4d4 at 6, etc.)
 
 
 # Tank package
@@ -194,12 +197,12 @@ Bonus to history and religion
 - Cheat death (become a lich)
 
 #### Rituals
-Familiar joining (summon a natural beast, up to cat size, to be your familiar)
-Protection circle
-Create effigy (gives +2 bonus against that one target, can have only one effigy)
-Exorcism
-Vision quest
-Visitation (can visit another location in non-corporeal form for about 5 minutes)
+- Familiar joining (summon a natural beast, up to cat size, to be your familiar)
+- Protection circle
+- Create effigy (gives +2 bonus against that one target, can have only one effigy)
+- Exorcism
+- Vision quest
+- Visitation (can visit another location in non-corporeal form for about 5 minutes)
 
 
 
@@ -410,6 +413,8 @@ _If ranks are purchased as the character goes up a level, assume her family is o
 - Noble IV [C] (royalty)
 - Wealthy II [C] (have lavish villa, twelve staff, and country estate, twenty staff, two +2 weapon or item (magical))
 
+### Linguist
+_Each level gives two languages, either spoke or read/write. Higher level will give the player of recognising unknown languages._
 
 ### Leader
 _Note that you are not a ally of yourself; none of these have any effect on yourself_
