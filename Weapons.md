@@ -42,10 +42,10 @@ Thrown rock|d4|r|Or anything of a decent size and weight to throw
 Thrown dagger|d6|rF|Can be thrown fast
 Thrown spear|3d6|r|Good damage, but limited to one or two a combat
 Sling|2d4|rM|Cheap ammo
-Short bow|2d6|rF|Fast reload
-Long bow|3d6|rFM|Takes a minor action to reload, but decent damage against unarmoured
-Light crossbow|d12|rM|Takes a minor action to reload, but decent against armoured foes
-Heavy crossbow|d20|rL|Takes a full standard action to reload, but good against armoured foes
+Short bow|2d6|rFX|Fast reload
+Long bow|3d6|rFMX|Takes a minor action to reload, but decent damage against unarmoured
+Light crossbow|d12|rMX|Takes a minor action to reload, but decent against armoured foes
+Heavy crossbow|d20|rLX|Takes a full standard action to reload, but good against armoured foes
 |||
 _Firearms_|||
 Arquebus|2d20|fLL|Very noisy. Takes two full standard actions to reload, and expensive to use, but look at all the damage!
@@ -66,16 +66,12 @@ Arquebus|2d20|fLL|Very noisy. Takes two full standard actions to reload, and exp
 
 
 ### Weapon specialisations:
-2H blade
-2H bash
-2H flail
-Whip
-Unarmed (giving extra damage)
-1H (giving shield skill)
-Polearms
-Bow
-Crossbow
-Firearm
+- 2H weapon
+- Whip
+- Unarmed (giving extra damage)
+- Sword and shield (giving shield skill)
+- Polearms
+- Bow (inc crossbow)
 
 
 ### Example
