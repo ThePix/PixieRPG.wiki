@@ -42,14 +42,11 @@ _Note that abilities with the same name (other than the number) on the same list
 ### Skills
 
 - Stealth
-- Athletics (strength based)
-- Lifting
-- Acrobatics (dexterity)
+- Lifting (strength)
+- Acrobatics
 - Subtefuge (sleight of hand, disguise)
 - Animal handing (inc riding)
-- Survival
 - Perception
-- Insight
 
 - Arcana
 - History
@@ -58,7 +55,6 @@ _Note that abilities with the same name (other than the number) on the same list
 - Medicine
 
 - Bluff
-- Intimidation
 - Diplomacy
 
 ### Resistances
