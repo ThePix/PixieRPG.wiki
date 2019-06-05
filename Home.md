@@ -2,6 +2,10 @@
 
 This is a table-top RPG.
 
+This system is (hopefully) for a high action fantasy adventure, though I think it could be readily adapted to other genres. It is more about cinematic action than gritty realism, so characters will be able to shake themselves off after a combat, and go straight on to the next one.
+
+The rules a simple, with quick character creation and easy maths.
+
 ## Rules
 
 The rules are somewhat inspired by DnD 4Ed, but slimmed down. You can find them [here](https://github.com/ThePix/PixieRPG/blob/master/pixies_and_predators.pdf).
