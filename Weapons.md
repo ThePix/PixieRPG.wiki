@@ -1,6 +1,6 @@
-_The aim is that every weapon has its day. If we have a broad sword that does d6 damage and a long sword that does d8, why would anyone pick the broad sword? And therefore, why is it even a choice? For each weapon, there is a situation where it will be your best choice, and the notes should suggest what that is._
+The aim is that every weapon has its day. If we have a broad sword that does d6 damage and a long sword that does d8, why would anyone pick the broad sword? And therefore, why is it even a choice? For each weapon, there is a situation where it will be your best choice, and the notes should suggest what that is.
 
-_Weapons that use multiple dice will be stopped by armour more than weapons using a single dice. A weapon doing 3d6 damage is good again unarmed foes, but a weapon doing d12 will be better against a foe with an armour of 3._
+_Note: Weapons that use multiple dice will be stopped by armour more than weapons using a single dice. A weapon doing 3d6 damage is good again unarmed foes, but a weapon doing d12 will be better against a foe with an armour of 3._
 
 
 Weapon | Damage | Flags | Notes
@@ -107,8 +107,8 @@ _Slings_
 - -2 if more than 20 squares away
 - miss if more than 30 squares away
 
-_ Bows, crossbows, firearms_
-- -2 if more than 50 squares away ()
+_Bows, crossbows, firearms_
+- -2 if more than 50 squares away
 - miss if more than 100 squares away
 
 Bows and firearms have _long_ ranges. It is doubtful you will have have to worry about their range!
