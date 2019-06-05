@@ -72,6 +72,7 @@ Arquebus|2d20|fLL|Very noisy. Takes two full standard actions to reload, and exp
 - Sword and shield (giving shield skill)
 - Polearms
 - Bow (inc crossbow)
+- Dual wield
 
 
 ### Example
