@@ -20,8 +20,8 @@ Battle axe|d10|mS|Good against armoured foes, but slow
 Great axe|2d10|m2SX|Requires skill, but does good damage, especially to unarmed foes
 |||
 _Bash_|||
-Club|m2d4||Includes improvised weapons
-Mace|md10||Good against armed foes
+Club|2d4|m|Includes improvised weapons
+Mace|d10|m|Good against armed foes
 Morning star|2d8|m|All round weapon
 Flail|d12|m2XY|Requires skill, especially good against armoured foes with shields
 Quarterstaff|2d4|mD|Good for defense
