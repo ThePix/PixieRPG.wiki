@@ -2,10 +2,13 @@
 
 A natural roll of 20 is a critical; it does the maximum damage (i.e., assume each die rolls the max).
 
+# Static targets
+
+Attacking a static target (unconscious body, etc.) is an automatic hit with a melee weapon.
 
 # Subduing
 
-You can declaring you are hitting to subdue. If your foe goes down, he or she will not die, but is unconscious and can be revived. If you attack with a blade, you are assumed to be attacking with the flat of he blade, and do so with a -2 penalty.
+You can declaring you are hitting to subdue (melee only). If your foe goes down, he or she will not die, but is unconscious and can be revived. If you attack with a blade, you are assumed to be attacking with the flat of he blade, and do so with a -2 penalty.
 
 Unarmed attacks, or attacks with unadorned clubs, etc. can subdue with no penalty. On the other hand, you cannot subdue with a mace or flail or other adorned weapon (i.e. covered in spikes or whatever).
 
