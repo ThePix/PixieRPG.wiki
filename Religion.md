@@ -1,0 +1,3 @@
+There are two types of god. Nature gods live in specific places, and are relatively powerless outside of that area (which would be typically less than a mile across). They reside in pools and ancient glades, in caves and mystical rocks. It is said that some can communicate to these gods via the creatures that live in the area.
+
+The gods of religion are somewhat different, and rather more powerful. They frequently enter into contracts - or covenants - with groups or individuals. Most city-states and most tribes will be associated with a god; the god will make demands of the people, such as certain ceremonies or customs to be observed, or practices prohibited.
