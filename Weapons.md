@@ -19,7 +19,7 @@ Wood axe|d8|mS|Cheap and readily available!
 Battle axe|d10|mS|Good against armoured foes, but slow
 Great axe|2d10|m2SX|Requires skill, but does good damage, especially to unarmed foes
 |||
-_Bash_|||
+_Bashing weapons_|||
 Club|2d4|m|Includes improvised weapons
 Mace|d10|m|Good against armed foes
 Morning star|2d8|m|All round weapon
@@ -28,12 +28,12 @@ Quarterstaff|2d4|mD|Good for defense
 Warhammer|2d10|mS|Slow but good damage
 2H hammer|2d12|m2SX|Lots of damage, but slow and requires skill
 |||
-_Polearm_|||
+_Polearms_|||
 Spear|2d8|mRXS|Extra reach, can be used as a thorn weapon too (also javelin or trident)
 Polearm|3d8|mRXS|Extra reach
 Halberd|3d6|mRXSH|Extra reach, and can be used to hook a foe
 |||
-_Whips|||
+_Whips_|||
 Whip|4d4|mRXS|Requires skill, but good against unarmed and extra reach
 Bull whip|4d4|mRRXS]|As whip, but even more reach
 |||
