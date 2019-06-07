@@ -1,6 +1,8 @@
-# Criticals
+# Criticals and misses
 
 A natural roll of 20 is a critical; it does the maximum damage (i.e., assume each die rolls the max).
+
+A natural roll of 1 is always a miss.
 
 # Static targets
 
