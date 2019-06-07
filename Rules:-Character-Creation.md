@@ -12,7 +12,7 @@ You start at level 3 to 5, as determined by the GM. You have two points per leve
 
 Packages can be found here:
 
-[Profession packages](Rules:-Profession-Packages)
+[Profession packages](https://github.com/ThePix/PixieRPG/wiki/Rules:-Profession-Packages)
 
 # Procedure
 
