@@ -74,15 +74,16 @@ _Note that abilities with the same name (other than the number) on the same list
 Base package for anyone not wanting to be a full mage.
 
 ### Warrior
-_You must select a weapon specialisation from the five below. Bonuses from this package apply only to weapons of that type._
+_You must select TWO weapon specialisation from the list below (such as a melee weapon and ranged weapon). Bonuses from this package apply only to weapons of that type._
 
 Bonus to hit (+1/lvl)
+
 Bonus hit points (+1/lvl)
 
 Specialise:
-- Sword and shield (+1 shield at level 1, +2 at level 4, +3 at level 7)
-- 2H weapon/Polearm/Whip/Bow (penalty is -4 at 0, reducing by 1 each level,down to 0)
-- Two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19)
+- Sword and shield (+1 shield at level 1, +2 at level 4, +3 at level 7) (2 attacks/turn at level 7, 3 attacks/turn at level 12, etc.)
+- 2H weapon/Polearm/Whip/Bow/Firearm (penalty is -4 at 0, reducing by 1 each level,down to 0) (2 attacks/turn at level 7, 3 attacks/turn at level 12, etc.)
+- Two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19) (!!!2 attacks/turn at level 7, 3 attacks/turn at level 12, etc.)
 - Unarmed (2d4 at 2, 3d4 at 4, 4d4 at 6, etc.)
 
 
@@ -364,6 +365,37 @@ _You could re-interpret this as fire-based or demonic or whatever, but the deter
 - Tentacle II [Ao] (character can cause tentacles to sprout from her sides; see Tentacle I for details; can attack separately)
 - Spider legs [Ao] (as a standard action, character can cause eight jointed legs to sprout from her sides, belly; can be dismissed as a minor action)
 - Also: spiny body, snake hair, claws, camouflage, tail, gills, batwings, dragon breath, poison
+
+
+### Channeller
+
+Allows a character to create a direct channel from himself to a target. This causes the target to heal, and the character to gain some of the target's expertise. The target can choose whether to resist or not (as the target does receive healing). You can never prevent the target getting healing, healing is only up to the target's maximum hits.
+
+_This can be performed as a minor action, allowing the character to grab a skill and use it in the same round._
+
+_Character needs to know the target has the spell or ability (in vague terms at least) to be able to grab it. For skill bonus you can just hope it is better than your own._
+
+_Target must be conscious for Channel I to VI._
+
+- Channel I [Sm] (creates a channel to the target, who must be within 1 square; the character gains a once per round ability from the target, useable until the end of their next turn. The target gains d10 hits, but is stunned one round)
+
+- Channel II [Sm] (as I but can also be used to get once per round spells)
+- Channel III [Sm] (as before, but can be used to get skill bonus)
+- Channel IV [Sm] (as before, but target gets 1/4 hits back)
+- Channel V [Sm] (as before, but range is 3 squares)
+- Channel VI [Sm] (as before, but can choose if target is stunned or dazed)
+- Channel VII [Sm] (as before, but also works on an unconscious - but not dead - target; target is brought back to 0 hits, then healed from there)
+- Channel VIII [Sm] (as before, but once per encounter can also be used to get a once per encounter ability or spell - but does not affect target's ability to use)
+- Channel IX [Sm] (as before, but target gets 1/2 hits back)
+- Channel X [Sm] (as before, but range is 5 squares)
+- Channel XI [Sm] (as before, but can choose if target is stunned or dazed or not)
+- Channel XII [Sm] (as before, but can get two once per encounter abilities/spells)
+- Channel XIII [Sm] (as before, but 3/4 hits are healed)
+- Channel XIV [Sm] (as before, but can get three once per encounter abilities/spells)
+- Channel XV [Sm] (as before, but target is fully healed)
+- Take ability [R] (character can permanently steal an ability or spell from the target, via a ritual taking 8 hours, during which time the target must be present, within 1 square; the target permanently loses the ability or spell)
+
+
 
 
 # Other skillsets
