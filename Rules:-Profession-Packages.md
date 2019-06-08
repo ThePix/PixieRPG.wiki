@@ -1,3 +1,5 @@
+_The is the stuff that is most likely to change!_
+
 # Fighter package
 
 Base package for anyone not wanting to be a full mage.
@@ -227,6 +229,7 @@ Will [E] (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 - Control [S] (force target to move up to two squares in your turn)
 - Mindblast [S]
 - Mindmeld [So] (two way communication, could be forced
+- Truth sense [S] (can tell if someone is lying)
 - Beast master [So] (control a beast)
 - Delusion [Sl] (target is convinced of one fact)
 - Mind protection [Sr] (immune to mind magic)
