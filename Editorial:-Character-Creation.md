@@ -31,7 +31,7 @@ There are no clerics built into the the system. If you want to play a cleric, ju
 
 I would like to give some mechanical alteration, but have yet to devise one!
 
-Healers
+### Healers
 
 There is not much scope for healers. In my view, the healer is a boring class to play because all you do is patch up your friends. It is great to have a healer in the party keeping you going, but not fun to play one, as everyone _else_ does the exciting stuff. 
 
