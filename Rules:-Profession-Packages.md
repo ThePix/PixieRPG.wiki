@@ -216,6 +216,47 @@ Bonus to either sleight of hand OR deception
 - Curses [Sl]
 
 
+
+### Channeller
+
+Allows a character to create a direct channel from himself to a target. This causes the target to heal, and the character to gain some of the target's expertise. The target can choose whether to resist or not (as the target does receive healing). You can never prevent the target getting healing, healing is only up to the target's maximum hits.
+
+_This can be performed as a minor action, allowing the character to grab a skill and use it in the same round._
+
+_Character needs to know the target has the spell or ability (in vague terms at least) to be able to grab it. For skill bonus you can just hope it is better than your own._
+
+_Target must be conscious for Channel I to VI._
+
+- Channel I [Sm] (creates a channel to the target, who must be within 1 square; the character gains a once per round ability from the target, useable until the end of their next turn. The target gains d10 hits, but is stunned one round)
+
+- Channel II [Sm] (as I but can also be used to get once per round spells)
+- Channel III [Sm] (as before, but can be used to get skill bonus)
+- Channel IV [Sm] (as before, but target gets 1/4 hits back)
+- Channel V [Sm] (as before, but range is 3 squares)
+- Channel VI [Sm] (as before, but can choose if target is stunned or dazed)
+- Channel VII [Sm] (as before, but also works on an unconscious - but not dead - target; target is brought back to 0 hits, then healed from there)
+- Channel VIII [Sm] (as before, but once per encounter can also be used to get a once per encounter ability or spell - but does not affect target's ability to use)
+- Channel IX [Sm] (as before, but target gets 1/2 hits back)
+- Channel X [Sm] (as before, but range is 5 squares)
+- Channel XI [Sm] (as before, but can choose if target is stunned or dazed or not)
+- Channel XII [Sm] (as before, but can get two once per encounter abilities/spells)
+- Channel XIII [Sm] (as before, but 3/4 hits are healed)
+- Channel XIV [Sm] (as before, but can get three once per encounter abilities/spells)
+- Channel XV [Sm] (as before, but target is fully healed)
+- Take ability [R] (character can permanently steal an ability or spell from the target, via a ritual taking 8 hours, during which time the target must be present, within 1 square; the target permanently loses the ability or spell)
+
+
+### Spell-Breaker
+
+- Spell breaker I [S] (removes all on-going spells from the caster)
+- Spell defence I [S] (caster gets +5 to saving throws against magic until the end of his next turn)
+- Spell breaker II [S] (removes all on-going spells from any target within 5 squares)
+- Spell defence II [S] (target within 5 squares gets +5 to saving throws against magic until the end of the caster's next turn)
+- Spell breaker III [S] (removes all on-going spells from any target within 10 squares)
+- Spell defence III [S] (target within 10 squares gets +5 to saving throws against magic until the end of the caster's next turn)
+- Spell wall [S] (creates a 7 square by 7 square zone that must include the caster's square, lasting until the end of the caster's next turn; can be extended one round as a minor action as often as desired; anyone in the zone gets a +5 to saving throws against magic)
+
+
 ### Mind-mage (single target only)
 
 Bonus to either intimidation OR bluff OR diplomacy
@@ -297,35 +338,6 @@ _You could re-interpret this as fire-based or demonic or whatever, but the deter
 - Tentacle II [Ao] (character can cause tentacles to sprout from her sides; see Tentacle I for details; can attack separately)
 - Spider legs [Ao] (as a standard action, character can cause eight jointed legs to sprout from her sides, belly; can be dismissed as a minor action)
 - Also: spiny body, snake hair, claws, camouflage, tail, gills, batwings, dragon breath, poison
-
-
-### Channeller
-
-Allows a character to create a direct channel from himself to a target. This causes the target to heal, and the character to gain some of the target's expertise. The target can choose whether to resist or not (as the target does receive healing). You can never prevent the target getting healing, healing is only up to the target's maximum hits.
-
-_This can be performed as a minor action, allowing the character to grab a skill and use it in the same round._
-
-_Character needs to know the target has the spell or ability (in vague terms at least) to be able to grab it. For skill bonus you can just hope it is better than your own._
-
-_Target must be conscious for Channel I to VI._
-
-- Channel I [Sm] (creates a channel to the target, who must be within 1 square; the character gains a once per round ability from the target, useable until the end of their next turn. The target gains d10 hits, but is stunned one round)
-
-- Channel II [Sm] (as I but can also be used to get once per round spells)
-- Channel III [Sm] (as before, but can be used to get skill bonus)
-- Channel IV [Sm] (as before, but target gets 1/4 hits back)
-- Channel V [Sm] (as before, but range is 3 squares)
-- Channel VI [Sm] (as before, but can choose if target is stunned or dazed)
-- Channel VII [Sm] (as before, but also works on an unconscious - but not dead - target; target is brought back to 0 hits, then healed from there)
-- Channel VIII [Sm] (as before, but once per encounter can also be used to get a once per encounter ability or spell - but does not affect target's ability to use)
-- Channel IX [Sm] (as before, but target gets 1/2 hits back)
-- Channel X [Sm] (as before, but range is 5 squares)
-- Channel XI [Sm] (as before, but can choose if target is stunned or dazed or not)
-- Channel XII [Sm] (as before, but can get two once per encounter abilities/spells)
-- Channel XIII [Sm] (as before, but 3/4 hits are healed)
-- Channel XIV [Sm] (as before, but can get three once per encounter abilities/spells)
-- Channel XV [Sm] (as before, but target is fully healed)
-- Take ability [R] (character can permanently steal an ability or spell from the target, via a ritual taking 8 hours, during which time the target must be present, within 1 square; the target permanently loses the ability or spell)
 
 
 
