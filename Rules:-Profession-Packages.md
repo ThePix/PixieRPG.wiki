@@ -7,14 +7,14 @@ Base package for anyone not wanting to be a full mage.
 ### Warrior
 _You must select TWO weapon specialisation from the list below (such as a melee weapon and ranged weapon). Bonuses from this package apply only to weapons of that type._
 
-Bonus to hit (+1/lvl)
-
-Bonus hit points (+1/lvl)
+- Bonus to hit (+1/lvl)
+- Bonus hit points (+1/lvl)
+- Extra attacks (+1 attacks/turn at level 7, +1 each extra 4 levels)
 
 Specialise:
-- Sword and shield (+1 shield at level 1, +2 at level 4, +3 at level 7) (2 attacks/turn at level 7, 3 attacks/turn at level 12, etc.)
-- 2H weapon/Polearm/Whip/Bow/Firearm (penalty is -4 at 0, reducing by 1 each level,down to 0) (2 attacks/turn at level 7, 3 attacks/turn at level 12, etc.)
-- Two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19) (!!!2 attacks/turn at level 7, 3 attacks/turn at level 12, etc.)
+- Sword and shield (+1 shield at level 1, +2 at level 4, +3 at level 7)
+- 2H weapon/Polearm/Whip/Bow/Firearm (penalty is -4 at 0, reducing by 1 each level,down to 0) 
+- Two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19)
 - Unarmed (2d4 at 2, 3d4 at 4, 4d4 at 6, etc.)
 
 
@@ -27,13 +27,13 @@ This will work best in conjunction with the warrior package.
 _A character can only be subject to one mark at a time. A mark lasts until the marker marks another or the marked is marked by another or either party  is dead or unconscious. Marking a foe is a free action._
 
 - Mark I (marked foe is at -2 when an attack does not target you)
-- Mark II
+- Mark II (marked foe is at -2 when an attack does not target you, you get an Opportunity Attack)
 
 
 
 - Armour [] (+1 at level 1, +2 at level 4, +3 at level 7)
 - Fortitude (+1 at level 2, +2 at level 5, +3 at level 8, etc)
-- Bonus hit points 3/lvl
+- Bonus hit points 2/lvl
 - Dazing blow (on successful attack, foe is dazed)
 - Stunning blow (on successful attack, foe is stunned)
 - Knockdown (on successful attack, foe is prone)
