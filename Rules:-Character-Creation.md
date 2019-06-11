@@ -59,7 +59,6 @@ _Note that abilities with the same name (other than the number) on the same list
 - Arcana
 - History
 - Nature
-- Religion
 - Medicine
 
 - Bluff
