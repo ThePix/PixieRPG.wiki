@@ -1,3 +1,5 @@
+# A Brief History of Time
+
 The universe is a swirling mass of primordial chaos, within which bubble-worlds float. Weak points between the world exist where those bubble-worlds intersect, and when portals are opened, the bubble-worlds are effectively pinned together.
 
 ### Elder Gods
@@ -7,6 +9,8 @@ Living in the chaos are entities called the Elder Gods. Some are older than the 
 ### Bubble Worlds
 
 The bubbles are flattened spheres, and can be several thousands miles across. The skin is of some tough, plastic-like material not made of conventional matter, more like a meniscus on the surface of the chaos. It is soft, and feels both hot and cold at the same time. It is transparent; beyond it you can see stars. You would need something with a chaophilic surface to actually penetrate the skin.
+
+![A bubble-world](https://raw.githubusercontent.com/ThePix/PixieRPG/master/bubble-world.png)
 
 When the bubbles formed, they were extremely hot. As the chaos cooled, so the bubbles cooled, the molten rock solidifying especially on the bottom and all around the sides. Lighter materials that had floated on top cooled more slowly. The end result was usually a world with rocky mountains around the outside of a huge sea.
 
