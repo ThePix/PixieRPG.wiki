@@ -27,7 +27,9 @@ _Community/Justice (?) family, fertility, farming_
 
 According to legend, Themis appeared spontaneously when the other four gods were arguing bitterly, and used her magic flute to calm them all, and persuade them to work together. She is, therefore, associated with the community - working together and the whole being greater than the sum of the individuals. Curiously, despite ot being part of the divine family, Themis is the god associated with family.
 
+### Minor Gods
 
+In addition, there are numerous minor gods.
 
 ---
 
