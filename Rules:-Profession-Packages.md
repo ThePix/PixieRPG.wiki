@@ -392,6 +392,16 @@ _If ranks are purchased as the character goes up a level, assume her family is o
 ### Linguist
 _Each level gives two languages, either spoke or read/write. Higher level will give the player of recognising unknown languages._
 
+
+### Specialist
+
+Each level allows the character to specialise at one fairly specific area within a skill. This gives a +4 bonus to that skill (in addition to the skill bonus). 
+
+A specialisation bonus cannot be greater than the character's level. A level 5 character could specialise in swimming twice, but will only get a +5 bonus. When she goes up a level, that will go up to +6.
+
+Some examples of specialisation are swimming (athletics), riding (animal handling) and lock picking (subterfuge). A character with a specialisation in swimming and an athletics skill of 2 gets a +6 bonus when trying to swim.
+
+
 ### Leader
 _Note that you are not a ally of yourself; none of these have any effect on yourself_
 
