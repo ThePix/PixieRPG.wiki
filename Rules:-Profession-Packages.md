@@ -1,13 +1,23 @@
 _The is the stuff that is most likely to change!_
 
+**Primary skill progress:** Many of these have a primary skill. A primary skill increases 1 per level up to level 5, then 1 every two levels up to level 15, then every three levels up to level 30, and then every 5 levels thereafter.
+
+> 1 2 3 4 5 7 9 11 13 15 18 21 24 27 30 35 40 45 50 etc.
+
+**Secondary skill progress:** Some have one or two secondary skills. A secondary skill increases 1 every 3 levels until level 30, and 1 every five levels thereafter. The first secondary skill starts at level 2, the second at level 3.
+
+> 2 5 8 11 14 17 20 23 26 29 34 39 44 49 etc.
+> 3 6 9 12 15 18 21 24 27 30 35 40 45 50 etc.
+
+
 # Fighter package
 
 Base package for anyone not wanting to be a full mage.
 
 ### Warrior
-_You must select TWO weapon specialisation from the list below (such as a melee weapon and ranged weapon). Bonuses from this package apply only to weapons of that type._
+_You must select TWO weapon specialisation from the list below (and you are recommended to get as a melee weapon type and ranged weapon type). Bonuses from this package apply only to weapons of that type._
 
-- Bonus to hit (+1/lvl)
+- Primary skill: Attack bonus for specialisation weapon type
 - Bonus hit points (+1/lvl)
 - Extra attacks (+1 attacks/turn at level 7, +1 each extra 4 levels)
 
@@ -47,7 +57,8 @@ These will work best in conjunction with the warrior package.
 You cannot do onslaught at the same time as berserk; you must choose if doing onslaught or greater onslaught or berserk before rolling. None can be used at the same time as a rogue skill.
 
 ### Rogue
-Bonus to subterfuge
+
+Secondary skill: Subterfuge
 
 Reflex (+1 at level 4, +2 at level 10, +3 at level 16, etc)
 Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
@@ -58,7 +69,9 @@ Extra damage (2dLVL) when you have combat advantage (both melee and range n)
 
 
 ### Barbarian
-Bonus to survival and nature
+
+Secondary skill: Survival
+Secondary skill: Nature
 
 Bonus hit points 1/lvl
 
@@ -79,7 +92,8 @@ Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 ### Elementalist
 _The elementalist taps into the raw elements of fire, frost and storm. These are relatively powerful, but you need to attune first, and can only access spells from one element at a time. Could be suitable for a mage-fighter hybrid._
 
-Bonus to Arcana
+Primary skill: Casting spells from this list
+Secondary skill: Arcana
 Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
 - Attune (you become attuned to either fire, ice or storm, last about 15 minutes or until you attune again; allows you to cast either fire OR ice OR storm spells, on-going spells terminate when you re-cast Attune)
@@ -109,7 +123,10 @@ Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 _The shaman and druid could both be clerics; they are the only options that have any form of healing; they both allow the character to perform certain rituals._
 
 ### Shaman (spirits)
-Bonus to history and religion
+
+Primary skill: Casting spells from this list
+Secondary skill: History
+Secondary skill: Religion
 
 - Familiar (can possess your familiar)
 - Converse with spirit
@@ -140,7 +157,10 @@ Bonus to history and religion
 
 
 ### Druid (nature)
-Bonus to nature, animal handling
+
+Primary skill: Casting spells from this list
+Secondary skill: Nature
+Secondary skill: Religion OR animal handling
 
 - Light
 - Beast tongue
@@ -172,7 +192,10 @@ Bonus to nature, animal handling
 
 
 ### Bodychanges
-Bonus to either acrobatics
+
+Primary skill: Casting spells from this list
+Secondary skill: Athletics
+
 Reflex (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
@@ -197,7 +220,9 @@ Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
 
 ### Shadow-dancer
-Bonus to either sleight of hand OR deception
+
+Primary skill: Casting spells from this list
+Secondary skill: Subterfuge
 
 - Hidden [Sr]
 - Pull [S] (target feels drawn towards you. moves two squares)
@@ -227,8 +252,10 @@ _Character needs to know the target has the spell or ability (in vague terms at 
 
 _Target must be conscious for Channel I to VI._
 
-- Channel I [Sm] (creates a channel to the target, who must be within 1 square; the character gains a once per round ability from the target, useable until the end of their next turn. The target gains d10 hits, but is stunned one round)
+Primary skill: Casting spells from this list
 
+
+- Channel I [Sm] (creates a channel to the target, who must be within 1 square; the character gains a once per round ability from the target, useable until the end of their next turn. The target gains d10 hits, but is stunned one round)
 - Channel II [Sm] (as I but can also be used to get once per round spells)
 - Channel III [Sm] (as before, but can be used to get skill bonus)
 - Channel IV [Sm] (as before, but target gets 1/4 hits back)
@@ -248,6 +275,8 @@ _Target must be conscious for Channel I to VI._
 
 ### Spell-Breaker
 
+Primary skill: Casting spells from this list
+
 - Spell breaker I [S] (removes all on-going spells from the caster)
 - Spell defence I [S] (caster gets +5 to saving throws against magic until the end of his next turn)
 - Spell breaker II [S] (removes all on-going spells from any target within 5 squares)
@@ -259,7 +288,8 @@ _Target must be conscious for Channel I to VI._
 
 ### Mind-mage (single target only)
 
-Bonus to either intimidation OR bluff OR diplomacy
+Primary skill: Casting spells from this list
+Secondary skill: Either intimidation OR bluff OR diplomacy
 
 Will [E] (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 
