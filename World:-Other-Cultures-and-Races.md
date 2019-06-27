@@ -40,6 +40,10 @@ Grimlocks are descended from humans ‘domesticated’ by the mind flayers, and 
 
 ### Orc
 
+They live in clans, and the honour of the clan is everything. To be clanless is to be the lowest of the low. A crime is punished by punishing the clan (but the clan may also punish the individual member). Clans are, as a starting point, an extended family, but it is not unknown for a clan to adopt someone. When a couple marry, the man will usually join the clan of the woman (but of course both clans must agree to the marriage and the move). The woman's brothers will teach the children the traditions of the clan (known as the small fathers).
+
+Some clans have traditional roles in society; perhaps as tavern keepers or road sweepers or civil servants or city guards. Some clans have reputations, perhaps as brewers of wine or makers of bows.
+
 Some orcs have accidentally become good; many have settled down to farm, raise families, etc.
 
 
@@ -58,11 +62,24 @@ Rational and lacking in empathy.
 
 ### Ghloas, golems, constructs and automata
 
-A **golem** is a single piece of some substance shaped into the form of a man (usually), and then magically animated. Some examples are tar golem, clay golem (the traditional golem), iron golem (or talos), stone golem (or animated statue).
+A **golem** is a single piece of some substance shaped into the form of a man (usually), and then magically animated. Some examples are:
+
+- tar
+- clay (the traditional golem)
+- iron (talos)
+- stone (animated statue)
+- wood
+- crystal
+- rope (hangman golem)
+- shadesteel
+- darkmetal
 
 Golems have very limited intelligence; they can only follow a single command. They are strong, but slow, and besides simple bash and slam attacks have no special combat abilities.
 
-More esoteric examples are rumoured, such as the laundry golem.
+More esoteric examples are rumoured, such as the laundrym. It is said that some intelligent spiders can create web golems (that can be healed with web spells)...
+
+There are stories of a super-powerful golem that stalks the land - possibly one of several. It was built by the goblins centuries ago, with a mission to destroy any non-goblin building, something it will do with alacrity and ease. Most places employ or at least welcome goblins to make the buildings become effectively goblin cities. Then again, it could be a story invented by the goblins...
+
 
 If the body is jointed, we have a **construct**. Constructs are easier to animate, as the magic is only bending a join, not a section of metal tubing! They also tend to be weaker than golems, but can be faster.
 
@@ -71,6 +88,7 @@ More sophisticated versions might use pistons and gears to convert the magic to 
 If a non-magical power source is used (for example, steam), then it is an **automaton**. It will likely still use magic to control the body, but in theory at least an automaton could be non-magical.
 
 The line between construct and automaton is not always clear.
+
 
 A **ghola** is an organic construct, grown in a vat, as part of a magic ritual. They vary dramatically in appearance and abilities.
 
