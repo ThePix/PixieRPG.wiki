@@ -12,10 +12,12 @@ _The is the stuff that is most likely to change!_
 
 # Fighter package
 
-Base package for anyone not wanting to be a full mage.
+Base package for anyone not wanting to be a full mage. You need this to be any good at combat without magic.
 
 ### Warrior
 _You must select TWO weapon specialisation from the list below (and you are recommended to get as a melee weapon type and ranged weapon type). Bonuses from this package apply only to weapons of that type._
+
+_You can buy the package twice to get a second two specialisations._
 
 - Primary skill: Attack bonus for specialisation weapon type
 - Bonus hit points (+1/lvl)
@@ -28,9 +30,9 @@ Specialise:
 - Unarmed (2d4 at 2, 3d4 at 4, 4d4 at 6, etc.)
 
 
-# Tank package
+# Secondary Fighter Packages
 
-This will work best in conjunction with the warrior package.
+These will work best in conjunction with the warrior package. A character can only use one of these three packages.
 
 ### Defender
 
@@ -51,12 +53,8 @@ _A character can only be subject to one mark at a time. A mark lasts until the m
 - Push back (on successful attack, you and foe move one square in foe's direction)
 - Dance of blades (on successful attack, you and foe each move one square in any direction)
 
-# Striker packages
 
-These will work best in conjunction with the warrior package.
-You cannot do onslaught at the same time as berserk; you must choose if doing onslaught or greater onslaught or berserk before rolling. None can be used at the same time as a rogue skill.
-
-### Rogue
+### Rogue (striker)
 
 Secondary skill: Subterfuge
 
@@ -68,7 +66,9 @@ Bonus hit points 1/lvl
 Extra damage (2dLVL) when you have combat advantage (both melee and range n)
 
 
-### Barbarian
+### Barbarian (striker)
+
+_You cannot do onslaught at the same time as berserk; you must choose if doing onslaught or greater onslaught or berserk before rolling._
 
 Secondary skill: Survival
 Secondary skill: Nature
@@ -120,9 +120,10 @@ Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
 
 
-_The shaman and druid could both be clerics; they are the only options that have any form of healing; they both allow the character to perform certain rituals._
 
 ### Shaman (spirits)
+
+_The shaman and druid could both be clerics; they are the only options that have any form of healing; they both allow the character to perform certain rituals._
 
 Primary skill: Casting spells from this list
 Secondary skill: History
@@ -158,6 +159,8 @@ Secondary skill: Religion
 
 ### Druid (nature)
 
+_The shaman and druid could both be clerics; they are the only options that have any form of healing; they both allow the character to perform certain rituals._
+
 Primary skill: Casting spells from this list
 Secondary skill: Nature
 Secondary skill: Religion OR animal handling
@@ -191,7 +194,9 @@ Secondary skill: Religion OR animal handling
 
 
 
-### Bodychanges
+### Ki Adept
+
+_The ki adept uses magic to enhance her own body, pushing it beyond normal human limits. This still needs some tweaking, so it is not over-powered (character can do a super-human jump every turn) or under-powered (character can jump once per encounter).
 
 Primary skill: Casting spells from this list
 Secondary skill: Athletics
@@ -273,17 +278,6 @@ Primary skill: Casting spells from this list
 - Take ability [R] (character can permanently steal an ability or spell from the target, via a ritual taking 8 hours, during which time the target must be present, within 1 square; the target permanently loses the ability or spell)
 
 
-### Spell-Breaker
-
-Primary skill: Casting spells from this list
-
-- Spell breaker I [S] (removes all on-going spells from the caster)
-- Spell defence I [S] (caster gets +5 to saving throws against magic until the end of his next turn)
-- Spell breaker II [S] (removes all on-going spells from any target within 5 squares)
-- Spell defence II [S] (target within 5 squares gets +5 to saving throws against magic until the end of the caster's next turn)
-- Spell breaker III [S] (removes all on-going spells from any target within 10 squares)
-- Spell defence III [S] (target within 10 squares gets +5 to saving throws against magic until the end of the caster's next turn)
-- Spell wall [S] (creates a 7 square by 7 square zone that must include the caster's square, lasting until the end of the caster's next turn; can be extended one round as a minor action as often as desired; anyone in the zone gets a +5 to saving throws against magic)
 
 
 ### Mind-mage (single target only)
@@ -450,7 +444,7 @@ Bonuses to persuade and diplomacy
 
 
 ### Meta-mage
-_This is only suitable for mages_
+_This is more suitable for mages._
 
 - Detect magic [Fm] (you spend a standard or minor action to feel your surroundings, detecting any magic spells in effect, magical creatures or items, but not if invisible)
 - Symbols [A] (you spend five minutes creating a symbol on a solid surface, with a spell you know embedded in it; the spell can be triggered to go off at your word or when something touches or walks over the symbol; you can only have one symbol active at a time; a symbol fades after one hour)
@@ -465,3 +459,18 @@ _This is only suitable for mages_
 - Runes [R] (you spend some days imbuing an item with runes with a spell you know embedded in it)
 - Repeat III [X] (any once per encounter spell can be cast five times per encounter)
 - Portals [R] (you spend some days enchanting a pair of suitable structures as portals)
+
+
+### Spell-Breaker
+
+_You must have a higher level in a single mage package. A character with level 4 in Shaman and level 2 in Shadow-dancer could get this up to level 3._
+
+Primary skill: Casting spells from this list
+
+- Spell breaker I [S] (removes all on-going spells from the caster)
+- Spell defense I [S] (caster gets +5 to saving throws against magic until the end of his next turn)
+- Spell breaker II [S] (removes all on-going spells from any target within 5 squares)
+- Spell defense II [S] (target within 5 squares gets +5 to saving throws against magic until the end of the caster's next turn)
+- Spell breaker III [S] (removes all on-going spells from any target within 10 squares)
+- Spell defense III [S] (target within 10 squares gets +5 to saving throws against magic until the end of the caster's next turn)
+- Spell wall [S] (creates a 7 square by 7 square zone that must include the caster's square, lasting until the end of the caster's next turn; can be extended one round as a minor action as often as desired; anyone in the zone gets a +5 to saving throws against magic)
