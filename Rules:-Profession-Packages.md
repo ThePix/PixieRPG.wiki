@@ -36,11 +36,16 @@ These will work best in conjunction with the warrior package. A character can on
 
 ### Defender
 
-_A character can only be subject to one mark at a time. A mark lasts until the marker marks another or the marked is marked by another or either party  is dead or unconscious. Marking a foe is a free action._
+_A character can only be subject to one mark at a time. A mark lasts until the marker marks another or the marked is marked by another or either party is dead or unconscious. Marking a foe is a free action._
 
 - Mark I (marked foe is at -2 when an attack does not target you)
-- Mark II (marked foe is at -2 when an attack does not target you, you get an Opportunity Attack)
-
+- Mark II (as Mark I, but in addition you get an Opportunity Attack if the target makes an an attack that does not target you)
+- Mark III (as Mark II, but in addition you get an Opportunity Attack if the target moves or shifts under his own volition)
+- Mark IV (as Mark III, but Opportunity Attack stops the move if successful)
+- Mark V (as Mark III, but Opportunity Attacks due to a Mark have combat advantage)
+- MultiMark I (as Mark V, but two targets can be marked)
+- MultiMark II (as Mark V, but three targets can be marked)
+- MultiMark III (as Mark V, but five targets can be marked)
 
 
 - Armour [] (+1 at level 1, +2 at level 4, +3 at level 7)
@@ -61,7 +66,9 @@ Secondary skill: Subterfuge
 Reflex (+1 at level 4, +2 at level 10, +3 at level 16, etc)
 Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 
-Bonus hit points 1/lvl
+Bonus hit points 1/2 lvl
+
+Can wear AC 1 at level 5, AC 2 at level 15
 
 Extra damage (2dLVL) when you have combat advantage (both melee and range n)
 
@@ -73,7 +80,9 @@ _You cannot do onslaught at the same time as berserk; you must choose if doing o
 Secondary skill: Survival
 Secondary skill: Nature
 
-Bonus hit points 1/lvl
+Bonus hit points 1/2 lvl
+
+Can wear AC 1 at level 5, AC 2 at level 15
 
 Stamina (+1 at level 4, +2 at level 10, +3 at level 16, etc)
 Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
@@ -376,6 +385,12 @@ _You could re-interpret this as fire-based or demonic or whatever, but the deter
 - Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 - Acrobatics (+1 at level 2, + 2 at level 5, etc)
 - Movement (+1 at level 3, + 2 at level 9, etc)
+
+
+### Ranger
+- Animal handling
+- Nature
+- Special bonus to riding and tracking
 
 ### Observer
 
