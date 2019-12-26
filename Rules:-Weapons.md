@@ -54,7 +54,7 @@ Arquebus|2d20|fLL|Very noisy. Takes two full standard actions to reload, and exp
 ### Notes
 - D - Defensive: A character using a defensive weapon can choose to take a penalty, up to 4, to the attack roll, and add that amount to her reflex until the start of her next turn.
 - S - Slow: A character wielding this weapon is at -4 to initiative. If a character did not take the penalty when initiative was determined, she cannot attack with this weapon this round.
-- F - Fast: A character wielding this weapon is at +4 to initiative.
+- F - Fast: A character wielding this weapon at the start of combat (and no other weapon without an F) is at +4 to initiative.
 - X - This weapon is difficult to wield, and attacks are made with a -4 penalty. This can be reduced by buying levels in the "Warrior" package with the right specialisation.
 - R - Reach 2; can attack a foe up to two squares away. 'RR' indicates a reach of three.
 - L - Takes a standard action to load (so generally will take a round to load, a round to fire). 'LL' indicates it takes two standard actions to reload. Godd luck using that more than once an encounter.
