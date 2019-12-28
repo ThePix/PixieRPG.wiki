@@ -27,11 +27,14 @@ Protections and vunerables to opposed elements do not interfere with each other.
 
 Ice and fire are opposed. An attack that does ice damage on a character with a fire status flag will remove the fire status flag, rather than add an ice status flag. The reverse applies too. However, if the character is suffering the full status effect (is on fire or frozen) then the elemental effect is ignored.
 
+Suppose Halith has 3 fire flags, is protected from fire, and vulnerable to ice. He takes an ice blast, that by default does four flags of ice... In the first consideration, the protection and vulnerable are ignored, and the four ice flags first act to remove the fire flags. This leaves one ice flag left over. This is applied normally, taking the vulnerable to ice in to account.
+
 Shock and nether are similarly opposed.
+
 
 ### Status effects
 
-- Fire: On fire! Take d4 hits
+- Fire: On fire! Take 4 hits per round
 - Ice: Frozen! Take double damage and slowed
 - Shock: Stunned!
 - Nether: Drained! All magic effects are negated (including on any items held), cannot cast spells, immune to spells
