@@ -1,34 +1,33 @@
 Attacks that do elemental damage can flag the target as affected by that element.
 
-For a person, two such flags will indicate an effect is in force. Significantly larger creatures may have more, smaller might have only one. For example, Halith is a man. He is hit e a spell that does fire damage. He takes the normal damage, but in addition he gains one "fire flag". Next round he is hit by a shock spell. This is a different type of damage, so now he also gains a "shock flag". In the third round he takes a second fire attack, giving him two "fire flags". This is enough to have the status effect apply; in this case he is now on fire.
+For a normal-sized character, such as a person, eight such flags will indicate an effect is in force. Large creatures will require 16, huge 32, whilst small creatures will have four and tiny only two. For example, Halith is a man. He is hit by a spell that does fire damage. He takes the normal damage, but in addition he gains five "fire flag". Next round he is hit by a shock spell. This is a different type of damage, so now he also gains three "shock flag". In the third round he takes a second fire attack, giving him another five "fire flags". This is enough to have the status effect apply; in this case he is now on fire.
 
-Any character with a status flag can roll d6 at the start of his turn. On a six, that flag is reduced in number by one. In the above example, Halith would roll once for the two "fire flags" and once for the "shock flag".
+Status flags drop by 1 each round (whether the effect applies or not), so at the end of his turn Halith reduces both his "fire flag" and "shock flag" by one. Once the "fire flag" is reduced to zero he is no longer burning.
 
 
 ### Vulnerable and Protection
 
-A "Vulnerable to..." spell or potion will reduce the number of flags before the status effect is applied by half, and may require a larger die roll to remove a status effect. A "Protection from..." might double or treble it. If both protection and vulnerable apply, subtract one from the other. Eg Protection IV and Vulnerable II result in Protection II.
+A character that has a "Vulnerable to..." spell or potion if effect takes additional flags when hit by that element, whilst a "Protection from..." spell or potion will reduce it. Furthermore, the rate at which flags are lost  will be modified.
+
+Spell|Flags accumulated|Flags lost
+---|---|---
+Protection 1|1/2|2
+Protection 2|1/3|3
+Protection 3|1/4|4
+Vulnerable 1|2|1/2
+Vulnerable 2|3|1/3
+Vulnerable 3|4|1/4
+
+Thus a character with a Protection 3 spell will take 1/4 the normal number of flags from an attack, and will lose 4 fire flag every tunn. This is therefore a very powerful spell!
 
 Protections and vunerables to opposed elements do not interfere with each other.
-
-- Protection I: x2 flags
-- Protection II: x3 flags
-- Protection III: x4 flags
-- Protection IV: x5 flags
-- Protection V: x5 flags, roll d4
-
-- Vulnerable I: /2 flags
-- Vulnerable II: /2 flags, roll d8
-- Vulnerable III: /2 flags, roll d10
-- Vulnerable IV: /2 flags, roll d12
-- Vulnerable V: /2 flags, roll d20
 
 
 ### Opposed Elements
 
-Ice and fire are opposed. An attack that does ice damage on a character with a fire status flag will remove the fire status flag, rather than add an ice status flag. The reverse applies too. If the character is suffering the full status effect (is on fire or frozen) then the elemental effect is ignored.
+Ice and fire are opposed. An attack that does ice damage on a character with a fire status flag will remove the fire status flag, rather than add an ice status flag. The reverse applies too. However, if the character is suffering the full status effect (is on fire or frozen) then the elemental effect is ignored.
 
-Shock and nether are similarly opposed
+Shock and nether are similarly opposed.
 
 ### Status effects
 
