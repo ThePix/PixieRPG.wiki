@@ -2,7 +2,7 @@ Attacks that do elemental damage can flag the target as affected by that element
 
 For a normal-sized character, such as a person, eight such flags will indicate an effect is in force. Large creatures will require 16, huge 32, whilst small creatures will have four and tiny only two. For example, Halith is a man. He is hit by a spell that does fire damage. He takes the normal damage, but in addition he gains five "fire flag". Next round he is hit by a shock spell. This is a different type of damage, so now he also gains three "shock flag". In the third round he takes a second fire attack, giving him another five "fire flags". This is enough to have the status effect apply; in this case he is now on fire.
 
-Status flags drop by 1 each round (whether the effect applies or not), so at the end of his turn Halith reduces both his "fire flag" and "shock flag" by one. Once the "fire flag" is reduced to zero he is no longer burning.
+Status flags drop by 1 each round, at the end of the character's turn (whether the effect applies or not), so at the end of his turn Halith reduces both his "fire flag" and "shock flag" by one. Once the "fire flag" is reduced to zero he is no longer burning.
 
 
 ### Vulnerable and Protection
