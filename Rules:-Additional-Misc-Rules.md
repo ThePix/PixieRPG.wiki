@@ -1,5 +1,19 @@
 # Dice Options
 
+### Primary and secondary targets
+
+One attack can target multiple foes. An obvious example would be a fireball, but some weapon attacks might too. Most attacks have just one primary target, but some have two or even three; some have none. A roll is made for each target to see if the attack was a success, and if it is a further roll is made for each to determine damage. Each primary target is considered entirely on its own.
+
+Area effect attacks general have secondary targets, but some spells and special weapon attacks might target one foe as the primary target, and a number of other foes as additional lesser targets. For these secondary targets, a single attack roll is made (but each target is then calculated individually, so some may hit and others miss). A single damage roll is made for all secondary targets.
+
+### Critical success and failure
+
+A natural (i.e., unmodified) roll of 20 is a critical. A critical is always a hit, and always does maximum damage.
+
+A natural roll of 1 is always a failure.
+
+Note that this only applies to "primary" attacks (which includes all standard weapon attacks)
+
 ### Take 10
 
 If the character has plenty of time to complete a task, the player can just "take 10"; i.e., assume she rolled a 10 and use that to calculate success. Obviously this is only useful if a 10 would be a success. It allows the game to proceed without a player making numerous rolls to complete a relatively simple task.
