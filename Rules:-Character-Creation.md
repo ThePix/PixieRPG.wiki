@@ -51,7 +51,42 @@ _Note that abilities with the same name (other than the number) on the same list
 
 Note that "Reflex" will be the most used by a long way.
 
+# Skill progression
 
+The table shows the how the bonus received increases as the character's levels in a profession-package increases. The primary skill (if there is one) increases rapidly at first, but slows down after level 5. Secondary skills the last three columns) only go up every three levels. The first secondary skill uses the "1st" column, etc., so progression is staggered.
+
+Levels|Primary|1st|2nd|3rd
+---|---|---|---|---
+1|1|1|0|0
+2|2|1|1|0
+3|3|1|1|1
+4|4|2|1|1
+5|5|2|2|1
+6|5|2|2|2
+7|6|3|2|2
+8|6|3|3|2
+9|7|3|3|3
+10|7|4|3|3
+11|8|4|4|3
+12|8|4|4|4
+13|9|5|4|4
+14|9|5|5|4
+15|10|5|5|5
+16|10|6|5|5
+17|10|6|6|5
+18|11|6|6|6
+19|11|7|6|6
+20|11|7|7|6
+21|12|7|7|7
+22|12|8|7|7
+23|12|8|8|7
+24|13|8|8|8
+25|13|9|8|8
+26|13|9|9|8
+27|14|9|9|9
+28|14|10|9|9
+29|14|10|10|9
+30|15|10|10|10
 # Key
 
 Each ability has a set of notes in square brackets indicating its nature. By default a spell or flourish (1) is instant, lasting only for the character's turn within a round; (2) can be cast once per round; and (3) can only be cast during a character's standard action.
