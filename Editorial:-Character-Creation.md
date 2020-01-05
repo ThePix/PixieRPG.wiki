@@ -6,9 +6,9 @@ The system I have ended up with gives a relatively small total number of combina
 
 Clearly there is a spectrum of character creation complexity, with pre-generated characters at the left and a system when the player can freely a thousand points on dozens of skills and feats to construct their own snowflake towards the right end. Where is the optimum point?
 
-There are two different factors, I suggest, that determine that. Te simplest is time. Picking from a handful of pregenerated characters will take seconds. Spending 1000 points will take many hours. The further to the right you go, the slower it will take. Indeed, the further to the right you go, the longer it will take to read the instructions, let alone create a character!
+There are two different factors, I suggest, that determine that. The simplest is time. Picking from a handful of pre-generated characters will take seconds. Spending 1000 points will take many hours. The further to the right you go, the slower it will take. Indeed, the further to the right you go, the longer it will take to read the instructions, let alone create a character!
 
-The other factor is the amount of choice or the flexibility. Clearly as the number of possible combinations increases, the number of choices increases, however it is my belief that the number of meaningful choices does not go up so fast. The difference between the pregenerated wizard and the pregenerated rogue is huge, the choice very real. The difference between a character with +4 in poison detection and +3 in poison preparation, compared to a character with +3 in poison detection and +4 in poison preparation is so slight as to be meaningless.
+The other factor is the amount of choice or the flexibility. Clearly as the number of possible combinations increases, the number of choices increases, however it is my belief that the number of meaningful choices does not go up so fast. The difference between the pre-generated wizard and the pre-generated rogue is huge, the choice very real. The difference between a character with +4 in poison detection and +3 in poison preparation, compared to a character with +3 in poison detection and +4 in poison preparation is so slight as to be meaningless.
 
 
 ### Race and Gender
@@ -35,7 +35,7 @@ I would like to give some mechanical alteration, but have yet to devise one!
 
 There is not much scope for healers. In my view, the healer is a boring class to play because all you do is patch up your friends. It is great to have a healer in the party keeping you going, but not fun to play one, as everyone _else_ does the exciting stuff. 
 
-Furthermore, if a character is doing more healing than everything else put together (as you would expect if the character is described as a "healer"), then that is a lot of healing; either each healing spell has little effect or the healers is doing nothing most of the time or the healing is keeping the party at full health all the time, and there is no risk of death - until the healer is taken out, and suddenly it is looking like a total party kill!
+Furthermore, if a character is doing more healing than everything else put together (as you would expect if the character is described as a "healer"), then that is a lot of healing; either each healing spell has little effect or the healer is doing nothing most of the time or the healing is keeping the party at full health all the time, and there is no risk of death - until the healer is taken out, and suddenly it is looking like a total party kill!
 
 A thread [rpg.net](https://forum.rpg.net/index.php?threads/why-does-everyone-hate-playing-the-healer.611182/) also discusses this.
 
