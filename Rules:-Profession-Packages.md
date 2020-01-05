@@ -1,33 +1,23 @@
 _The is the stuff that is most likely to change!_
 
-**Primary skill progress:** Many of these have a primary skill. A primary skill increases 1 per level up to level 5, then 1 every two levels up to level 15, then every three levels up to level 30, and then every 5 levels thereafter.
-
-> 1 2 3 4 5 7 9 11 13 15 18 21 24 27 30 35 40 45 50 etc.
-
-**Secondary skill progress:** Some have one or two secondary skills. A secondary skill increases 1 every 3 levels until level 30, and 1 every five levels thereafter. The first secondary skill starts at level 2, the second at level 3.
-
-> 2 5 8 11 14 17 20 23 26 29 34 39 44 49 etc.
-> 3 6 9 12 15 18 21 24 27 30 35 40 45 50 etc.
-
 
 # Fighter package
 
 Base package for anyone not wanting to be a full mage. You need this to be any good at combat without magic.
 
 ### Warrior
-_You must select TWO weapon specialisation from the list below (and you are recommended to get as a melee weapon type and ranged weapon type). Bonuses from this package apply only to weapons of that type._
+_You must select TWO weapons to specialise in (probably a melee weapon type and ranged weapon type). Bonuses from this package apply only to weapons of that type._
 
-_You can buy the package twice to get a second two specialisations._
+_You can buy the package twice to get a second two specialisations (but cannot specialise in the same weapon twice)._
 
 - Primary skill: Attack bonus for specialisation weapon type
 - Bonus hit points (+1/lvl)
-- Extra attacks (+1 attacks/turn at level 7, +1 each extra 4 levels)
 
-Specialise:
-- Sword and shield (+1 shield at level 1, +2 at level 4, +3 at level 7)
-- 2H weapon/Polearm/Whip/Bow/Firearm (penalty is -4 at 0, reducing by 1 each level,down to 0) 
+Fighting style specialisation (select one):
+- Sword and shield (+1 shield at level 1, +2 at level 3, +3 at level 7, +4 at level 12)
+- 2H weapon/Polearm/Whip/Bow/Firearm (penalty is -4 at 0, reducing by 1 each level, down to 0) 
 - Two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19)
-- Unarmed (2d4 at 2, 3d4 at 4, 4d4 at 6, etc.)
+- Unarmed (2d4 at 3, 3d4 at 6, 4d4 at 9, etc.)
 
 
 # Secondary Fighter Packages
@@ -38,23 +28,23 @@ These will work best in conjunction with the warrior package. A character can on
 
 _A character can only be subject to one mark at a time. A mark lasts until the marker marks another or the marked is marked by another or either party is dead or unconscious. Marking a foe is a free action._
 
+- Bonus hit points (+1/lvl)
+
+
+
 - Mark I (marked foe is at -2 when an attack does not target you)
-- Mark II (as Mark I, but in addition you get an Opportunity Attack if the target makes an an attack that does not target you)
-- Mark III (as Mark II, but in addition you get an Opportunity Attack if the target moves or shifts under his own volition)
-- Mark IV (as Mark III, but Opportunity Attack stops the move if successful)
-- Mark V (as Mark III, but Opportunity Attacks due to a Mark have combat advantage)
-- MultiMark I (as Mark V, but two targets can be marked)
-- MultiMark II (as Mark V, but three targets can be marked)
-- MultiMark III (as Mark V, but five targets can be marked)
-
-
-- Armour [] (+1 at level 1, +2 at level 4, +3 at level 7)
+- Armour 1 (+1 armour)
 - Fortitude (+1 at level 2, +2 at level 5, +3 at level 8, etc)
-- Bonus hit points 2/lvl
+- Mark II (as Mark I, but in addition you get an Opportunity Attack if the target makes an an attack that does not target you)
+- Armour 2 (+2 armour)
 - Dazing blow (on successful attack, foe is dazed)
+- Mark III (as Mark II, but in addition you get an Opportunity Attack if the target moves or shifts under his own volition)
 - Stunning blow (on successful attack, foe is stunned)
 - Knockdown (on successful attack, foe is prone)
+- Mark IV (as Mark III, but Opportunity Attack stops the move if successful)
 - Draw in (on successful attack, you and foe move one square in your direction)
+- Mark V (as Mark III, but Opportunity Attacks due to a Mark have combat advantage)
+- Armour 3 (+3 armour)
 - Push back (on successful attack, you and foe move one square in foe's direction)
 - Dance of blades (on successful attack, you and foe each move one square in any direction)
 
