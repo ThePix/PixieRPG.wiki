@@ -8,7 +8,7 @@ Download the PDF from [here](https://github.com/ThePix/PixieRPG/blob/master/char
 
 # Overview
 
-You start at level 3 to 5, as determined by the GM. You have two points per level, possibly with a few extra points at the start (I am currently thinking starting at level 3 with 8 to 10 point). Each point buys a level in a profession-package, but you cannot go higher than your current level. Each time you go up a level, you get two more points to spend. Some packages work well together. Some are useless without another package.
+You start at level 5. You have one point per level, with two extra points at the start (so you start with seven points). Each point buys a level in a profession-package - however, you cannot go higher than half your current level (round up). Each time you go up a level, you get one more point to spend. Some packages work well together. Some are useless without another package.
 
 Packages can be found here:
 
@@ -22,13 +22,13 @@ If you want to play an exotic race, just put the name of the race on your charac
 
 Put in your level, as decided by the GM; this will probably be between 3 and 5.
 
-You can spend 4 points on non-combat skills (this is a one-off; you do not get extra points when you go up a level). These will determine the "Init" value of each skill, and any skill you assign no points to will start at zero.
+At character creation, you can spend assign two +2 bonuses to any non-combat skills or a single +3 bonus to just one non-combat skill. These will determine the "Init" value of each skill, and any skill you assign no points to will start at zero. This is a one-off event when you create your character, and will not change ever!
 
-You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Write this in under "Hobby". Your skill is always equal to your current level.
+You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Write this in under "Hobby". Your skill is always equal to half your current level (round up), so this will improive as the game progresses.
 
-You now need to select the profession packages you want. These should be listed in the top right, together with the level. You cannot have any at a higher level than your character is. The total number of levels should be equal to the number of points the GM allows at the start; you will get two more points each time you go up a level.
+You now need to select the profession packages you want. These should be listed in the top right, together with the level. You cannot have any at a higher level than half your current level (round up). The total number of levels should be equal to the character's current level plus 2; you will get one extra point each time you go up a level.
 
-If your character is level three, and the GM gives you eight points, you could split them 3/3/2 or 3/2/2/1 or even 1/1/1/1/1/1/1/1 (though I recommend getting the highest level in one package). You cannot have 5/3 or 3/3/3.
+Thus when you start at level 5, you will have 7 points. You could split them 3/3/1 or 3/2/2 or even 1/1/1/1/1/1/1 (though I recommend getting the highest level in one package). You cannot have 4/3 or 3/3/2.
 
 Depending on your choices, you may have bonuses to your skills, record these in the "Abil" column, then determine the totals in the "Tot" boxes. Similarly, you may have bonuses to your resistances.
 
