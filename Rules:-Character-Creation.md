@@ -8,7 +8,7 @@ Download the PDF from [here](https://github.com/ThePix/PixieRPG/blob/master/char
 
 # Overview
 
-You start at level 3 to 5, as determined by the GM. You have two points per level. Each point buys a level in a profession-package, but you cannot go higher than your current level. Each time you go up a level, you get two more points to spend. Some packages work well together. Some are useless without another package.
+You start at level 3 to 5, as determined by the GM. You have two points per level, possibly with a few extra points at the start (I am currently thinking starting at level 3 with 8 to 10 point). Each point buys a level in a profession-package, but you cannot go higher than your current level. Each time you go up a level, you get two more points to spend. Some packages work well together. Some are useless without another package.
 
 Packages can be found here:
 
@@ -18,17 +18,17 @@ Packages can be found here:
 
 Once you have printed out your character sheet, put in your character name.
 
-If you want to play an exotic race, just put the name of the race on your character sheet. If you feel your character should have any special abilities due to that race, make sure you buy them. If you want your character to have a certain profession put that in two. Both boxes are optional, and neither affect your rolls (just your role-playing).
+If you want to play an exotic race, just put the name of the race on your character sheet. If you feel your character should have any special abilities due to that race, make sure you buy them. If you want your character to have a certain profession put that in two. Both boxes are optional, and neither affect your rolls - just your role-playing.
 
 Put in your level, as decided by the GM; this will probably be between 3 and 5.
 
 You can spend 4 points on non-combat skills (this is a one-off; you do not get extra points when you go up a level). These will determine the "Init" value of each skill, and any skill you assign no points to will start at zero.
 
-You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Write this in under "Diplomacy". Your skill is always equal to your current level.
+You can also select some specific background skill or knowledge area (such as juggling, singing, sculpture, wine appreciation, cookery, local politics, ancient history of one nation, traditions and customs of another nation). Write this in under "Hobby". Your skill is always equal to your current level.
 
-You now need to select the profession packages you want. These should be listed in the top right, together with the level. You cannot have any at a higher level than your character is, and the total number of levels must not exceed twice your character's level.
+You now need to select the profession packages you want. These should be listed in the top right, together with the level. You cannot have any at a higher level than your character is. The total number of levels should be equal to the number of points the GM allows at the start; you will get two more points each time you go up a level.
 
-If your character is level four, you could split them 4/4 or 4/2/1/1 or even 1/1/1/1/1/1/1/1 (though I recommend getting the highest level in one package). You cannot have 5/3 or 3/3/3.
+If your character is level three, and the GM gives you eight points, you could split them 3/3/2 or 3/2/2/1 or even 1/1/1/1/1/1/1/1 (though I recommend getting the highest level in one package). You cannot have 5/3 or 3/3/3.
 
 Depending on your choices, you may have bonuses to your skills, record these in the "Abil" column, then determine the totals in the "Tot" boxes. Similarly, you may have bonuses to your resistances.
 
@@ -43,33 +43,13 @@ Finally, it is a good idea to list any ability that can be used in combat so you
 _Note that abilities with the same name (other than the number) on the same list REPLACE the lower versions; they do NOT stack with each other. A character cannot use Berserk I and Berserk II at the same time, when she gets Berserk II, Berserk I is lost forever. Skills from different lists do stack (unless noted otherwise)_
 
 
-
-### Races
-
-
-### Skills
-
-- Stealth
-- Lifting (strength)
-- Acrobatics
-- Subtefuge (sleight of hand, disguise)
-- Animal handing (inc riding)
-- Perception
-
-- Arcana
-- History
-- Nature
-- Medicine
-
-- Bluff
-- Diplomacy
-
 ### Resistances
 
 - Reflex (physical attacks, including elemental spells)
 - Stamina (poison, death)
 - Will (will contests, mind magic)
 
+Note that "Reflex" will be the most used by a long way.
 
 
 # Key
