@@ -30,17 +30,12 @@ _A character can only be subject to one mark at a time. A mark lasts until the m
 
 - Bonus hit points (+1/lvl)
 
-
-
 - Mark I (marked foe is at -2 when an attack does not target you)
 - Armour 1 (+1 armour)
 - Fortitude (+1 at level 2, +2 at level 5, +3 at level 8, etc)
 - Mark II (as Mark I, but in addition you get an Opportunity Attack if the target makes an an attack that does not target you)
 - Armour 2 (+2 armour)
-- Dazing blow (on successful attack, foe is dazed)
 - Mark III (as Mark II, but in addition you get an Opportunity Attack if the target moves or shifts under his own volition)
-- Stunning blow (on successful attack, foe is stunned)
-- Knockdown (on successful attack, foe is prone)
 - Mark IV (as Mark III, but Opportunity Attack stops the move if successful)
 - Draw in (on successful attack, you and foe move one square in your direction)
 - Mark V (as Mark III, but Opportunity Attacks due to a Mark have combat advantage)
