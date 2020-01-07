@@ -28,34 +28,56 @@ These will work best in conjunction with the warrior package. A character can on
 
 _A character can only be subject to one mark at a time. A mark lasts until the marker marks another or the marked is marked by another or either party is dead or unconscious. Marking a foe is a free action._
 
-- Bonus hit points (+1/lvl)
+Bonus hit points (+2/lvl)
 
-- Mark I (marked foe is at -2 when an attack does not target you)
-- Armour 1 (+1 armour)
-- Fortitude (+1 at level 2, +2 at level 5, +3 at level 8, etc)
-- Mark II (as Mark I, but in addition you get an Opportunity Attack if the target makes an an attack that does not target you)
-- Armour 2 (+2 armour)
-- Mark III (as Mark II, but in addition you get an Opportunity Attack if the target moves or shifts under his own volition)
-- Mark IV (as Mark III, but Opportunity Attack stops the move if successful)
-- Draw in (on successful attack, you and foe move one square in your direction)
-- Mark V (as Mark III, but Opportunity Attacks due to a Mark have combat advantage)
-- Armour 3 (+3 armour)
-- Push back (on successful attack, you and foe move one square in foe's direction)
-- Dance of blades (on successful attack, you and foe each move one square in any direction)
+1. Mark I (marked foe is at -2 when an attack does not target you)
+1. Armour 1 (+1 armour)
+1. Fortitude (+1 at level 2, +2 at level 5, +3 at level 8, etc)
+1. Mark II (as Mark I, but in addition you get an Opportunity Attack if the target makes an an attack that does not target you)
+1. Armour 2 (+2 armour)
+1.
+1. Mark III (as Mark II, but in addition you get an Opportunity Attack if the target moves or shifts under his own volition)
+1. Draw in (on successful attack, you and foe move one square in your direction)
+1.
+1. Mark IV (as Mark III, but Opportunity Attack stops the move if successful)
+1. Push back (on successful attack, you and foe move one square in foe's direction)
+1.
+1. Mark V (as Mark III, but Opportunity Attacks due to a Mark have combat advantage)
+1. Armour 3 (+3 armour)
+1. Dance of blades (on successful attack, you and foe each move one square in any direction)
+1.
+1.
 
 
 ### Rogue (striker)
 
 Secondary skill: Subterfuge
 
-Reflex (+1 at level 4, +2 at level 10, +3 at level 16, etc)
-Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
-
 Bonus hit points 1/2 lvl
 
-Can wear AC 1 at level 5, AC 2 at level 15
-
-Extra damage (2dLVL) when you have combat advantage (both melee and range n)
+1. Reflexes 1
+1. Init 2
+1. Sneak attack 1 (additional 2d6 damage when you have combat advantage with short sword or dagger)
+1.
+1. Init 3
+1.
+1. Armour 1
+1. Init 4
+1.
+1. Reflexes 2
+1. Init 5
+1. Sneak attack 2 (additional 3d6 damage when you have combat advantage with broad sword or similar or shorter blade)
+1.
+1. Init 6
+1.
+1. Armour 2
+1. Init 7
+1.
+1. Reflexes 3 
+1. Init 8
+1. Sneak attack 3 (additional 4d6 damage when you have combat advantage with broad sword or similar or shorter blade)
+1.
+1. Init 8 (+9 init)
 
 
 ### Barbarian (striker)
@@ -67,7 +89,14 @@ Secondary skill: Nature
 
 Bonus hit points 1/2 lvl
 
-Can wear AC 1 at level 5, AC 2 at level 15
+1. Init 1 (+1)
+1. Stamina 1 (+1)
+1. Onslaught 1: +5 to damage each successive turn you hit a foe in melee (not necessarily the same one), up to a max of +10
+1. Armour 1
+1. Stamina 2 (+2)
+1. Init 2 (+2)
+
+
 
 Stamina (+1 at level 4, +2 at level 10, +3 at level 16, etc)
 Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
@@ -77,6 +106,7 @@ Initiative (+1 at level 1, +2 at level 7, +3 at level 13, etc)
 - Berserk I: +2 to damage, -3 to DB
 - Berserk II: +2 to damage, -2 to DB
 - Berserk III: +4 to damage, -2 to DB
+1.  AC 2 at level 15
 - Berserk IV: +4 to damage, -1 to DB
 - Berserk V: +6 to damage, -1 to DB
 
