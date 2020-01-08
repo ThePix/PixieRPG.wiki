@@ -37,15 +37,19 @@ _Whips_|||
 Whip|4d4|mRXS|Requires skill, but good against unarmed and extra reach
 Bull whip|4d4|mRRXS]|As whip, but even more reach
 |||
-_Ranged_|||
+_Thrown_|||
 Thrown rock|d4|r|Or anything of a decent size and weight to throw
 Thrown dagger|d6|rF|Can be thrown fast
 Thrown spear|3d6|r|Good damage, but limited to one or two a combat
-Sling|2d4|rM|Cheap ammo
+|||
+_Bows_|||
 Short bow|2d6|rFX|Fast reload
 Long bow|3d6|rFMX|Takes a minor action to reload, but decent damage against unarmoured
 Light crossbow|d12|rMX|Takes a minor action to reload, but decent against armoured foes
 Heavy crossbow|d20|rLX|Takes a full standard action to reload, but good against armoured foes
+|||
+_Slings_|||
+Sling|2d4|rM|Cheap ammo
 |||
 _Firearms_|||
 Arquebus|2d20|fLL|Very noisy. Takes two full standard actions to reload, and expensive to use, but look at all the damage!
@@ -62,7 +66,9 @@ Arquebus|2d20|fLL|Very noisy. Takes two full standard actions to reload, and exp
 - 2 - Two-handed weapon
 - Y - Shield bonuses are halved (round down) against this weapon
 - H - On a successful hit, can optionally attempt to hook a foe, drawing him one square closer if more than a square away, or off his mount if mounted (foe gets a save vs reflex)
-- m/r/f - All weapons are classified as melee (m), ranged (r) or firearms (f). If you have no skill in a weapon you can use half the skill of another weapon in that class, so a skill of 8 in long bow allows you to use any other ranged weapon with a skill of 4.
+- m/r/f - All weapons are classified as melee (m), ranged (r) or firearms (f)
+
+If you have no skill in a weapon you can use half the skill of another weapon in that class. In the table above, the class is indicated by the heading in italics, so Unarmed, Blades, Axes, etc. A skill of 8 in long bow allows you to use any other bow with a skill of 4.
 
 
 ### Weapon specialisations:
