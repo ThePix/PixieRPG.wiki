@@ -6,18 +6,22 @@ _The is the stuff that is most likely to change!_
 Base package for anyone not wanting to be a full mage. You need this to be any good at combat without magic.
 
 ### Warrior
-_You must select TWO weapons to specialise in (probably a melee weapon type and ranged weapon type). Bonuses from this package apply only to weapons of that type._
 
-_You can buy the package twice to get a second two specialisations (but cannot specialise in the same weapon twice)._
+_You can select up to THREE weapons to specialise in (recommend at least one melee and one ranged). Bonuses from this package apply only to those three weapons._
 
 - Primary skill: Attack bonus for specialisation weapon type
 - Bonus hit points (+1/lvl)
 
 Fighting style specialisation (select one):
 - Sword and shield (+1 shield at level 1, +2 at level 3, +3 at level 7, +4 at level 12)
-- 2H weapon/Polearm/Whip/Bow/Firearm (penalty is -4 at 0, reducing by 1 each level, down to 0) 
+- Marksman (additional +1 bonus to any bow OR any thrown OR any firearm at levels 3, 9, 17)
 - Two weapons (penalty is -2/-5 at 0, -1/-5 at 1, -1/-4 at 4, 0/-4 at 7, 0/-3 at 10, 0/-2 at 13, 0/-1 at 16, 0/0 at 19)
 - Unarmed (2d4 at 3, 3d4 at 6, 4d4 at 9, etc.)
+
+- 2H weapon (penalty is -4 at 0, reducing by 1 each level, down to 0)
+- Polearm (penalty is -4 at 0, reducing by 1 each level, down to 0)
+- Whip (penalty is -4 at 0, reducing by 1 each level, down to 0)
+- Bow (penalty is -4 at 0, reducing by 1 each level, down to 0) 
 
 
 # Secondary Fighter Packages
