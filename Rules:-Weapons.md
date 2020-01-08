@@ -119,5 +119,5 @@ _Bows, crossbows, firearms_
 
 Bows and firearms have _long_ ranges. It is doubtful you will have have to worry about their range!
 
-Note that while the arquebus is historically a great weapon of war, it is not as accurate as a bow. In battle, an untrained fighter can fire it at the opposing army and it will probably get one of them. A trained bowman, on the other hand, will take out a specific target with an arrow to he head. It was only with rifling that firearms became accurate, until that time, the direction of bullet was determined by which bit of the barrel it last touched as much as the direction the barrel was pointing.
+Note that while the arquebus is historically a great weapon of war, it is not as accurate as a bow. In battle, an untrained fighter can fire it at the opposing army and it will probably get one of them. A trained bowman, on the other hand, will take out a specific target with an arrow to he head. It was only with rifling that firearms became accurate; until that time, the direction of bullet was determined by which bit of the barrel it touched last as much as the direction the barrel was pointing.
 
