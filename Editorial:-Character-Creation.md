@@ -39,3 +39,9 @@ Furthermore, if a character is doing more healing than everything else put toget
 
 A thread [rpg.net](https://forum.rpg.net/index.php?threads/why-does-everyone-hate-playing-the-healer.611182/) also discusses this.
 
+
+### Randomness
+
+There is nothing random in the character creation process. Randomness necessarily creates unbalanced characters. A player who rolls well during character creation will have a better character than a player who rolls bad for the entire game.
+
+Randomness during play creates excitement. Randomness during character creation creates frustration.
