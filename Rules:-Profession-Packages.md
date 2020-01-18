@@ -1,4 +1,4 @@
-_The is the stuff that is most likely to change!_
+_The is the first draft. The most recent version is in JavaScript, and can be found [here](), and is best viewed by installing reg_web and running the web server._
 
 
 # Fighter package
